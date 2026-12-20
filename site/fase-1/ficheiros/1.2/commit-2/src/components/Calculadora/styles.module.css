@@ -1,0 +1,58 @@
+.calculadora {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+@media screen and (max-width: 768px) {
+  .calculadora {
+    grid-template-columns: 1fr;
+  }
+}
+
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.rotulo {
+  font-weight: var(--ifm-font-weight-bold);
+}
+
+.campo input {
+  padding: 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-size: 1rem;
+}
+
+.campo input:focus {
+  border-color: var(--ifm-color-primary);
+  outline: 2px solid var(--ifm-color-primary-lightest);
+}
+
+.campo small {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.resultados {
+  display: table;
+  width: 100%;
+  align-self: start;
+}
+
+.valor {
+  font-weight: var(--ifm-font-weight-bold);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

@@ -1,0 +1,346 @@
+{
+  "fase": 1,
+  "repo_oficial": "ADC-Site",
+  "unidades": [
+    {
+      "id": "1.1",
+      "titulo": "Guia da gestão de campanhas",
+      "ramo": "feature/1.1-guia",
+      "commits": [
+        {
+          "numero": 1,
+          "mensagem": "docs: escrever a introdução, o que é uma campanha e o ciclo de vida",
+          "ficheiros": [
+            "docs/a-nossa-aplicacao.md",
+            "docs/ciclo-de-vida.md",
+            "docs/intro.md",
+            "docs/o-que-e-uma-campanha.md",
+            "docusaurus.config.js",
+            "package-lock.json",
+            "package.json"
+          ],
+          "apagar": [],
+          "tree_antes": "bc79e1f880022832be641d332d87473cb63c16aa",
+          "tree_depois": "c6545d25df04494795df90b31d81c91b5e5c2362"
+        },
+        {
+          "numero": 2,
+          "mensagem": "docs: escrever a parte Planear do guia: objetivos, público, canais e budget",
+          "ficheiros": [
+            "docs/planear/_category_.json",
+            "docs/planear/budget.md",
+            "docs/planear/canais.md",
+            "docs/planear/objetivos-e-publico.md"
+          ],
+          "apagar": [],
+          "tree_antes": "c6545d25df04494795df90b31d81c91b5e5c2362",
+          "tree_depois": "292026874a6cbced1f75a3758fe7b32719377412"
+        },
+        {
+          "numero": 3,
+          "mensagem": "docs: escrever criativos, métricas e o glossário",
+          "ficheiros": [
+            "docs/executar-e-medir/_category_.json",
+            "docs/executar-e-medir/criativos-e-aprovacao.md",
+            "docs/executar-e-medir/metricas.md",
+            "docs/glossario.md"
+          ],
+          "apagar": [],
+          "tree_antes": "292026874a6cbced1f75a3758fe7b32719377412",
+          "tree_depois": "649f25cc7490e304a58163a35c9285436b40288d"
+        }
+      ],
+      "ficheiros_finais": {
+        ".gitattributes": "d64e0070a7fae387686517d539705a15dc5d9dca",
+        ".github/ISSUE_TEMPLATE/bug.md": "2c9a5c702de1cc2facea9ae42c6853aa4ab6b1fa",
+        ".github/ISSUE_TEMPLATE/tarefa.md": "965224ba18057cded53ef14be4b6dd7069680c8e",
+        ".github/pull_request_template.md": "5f6f16058f1f3105b2fc51d3f4b59cb88a27495d",
+        ".github/workflows/publicar.yml": "ae3a3b1b10fe4a31923eebd75fd31b57162183ee",
+        ".github/workflows/verificar.yml": "8f077523d70b9e1a591234439db2807ca51d1b09",
+        ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
+        "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
+        "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
+        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
+        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
+        "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
+        "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
+        "docs/executar-e-medir/_category_.json": "0d7087343309a34d5e03e12f63a20fd954950f29",
+        "docs/executar-e-medir/criativos-e-aprovacao.md": "8295e34c7bf91faea12ecaa597e53a1c883866d9",
+        "docs/executar-e-medir/metricas.md": "ba27ae4ffe87fb60ca02fd5f484c1676ff726ff9",
+        "docs/glossario.md": "e5dc034a4e0c14e2809fa3b7b0f84b3ca3a5765b",
+        "docs/intro.md": "654bb7d047684d154766a383979f63bd262173d5",
+        "docs/o-que-e-uma-campanha.md": "d2a55ca25879233af91705a0d408f9400c9687b5",
+        "docs/planear/_category_.json": "9f6228e3a1b643eeb0f8b2807bf6cbfeb4c64c20",
+        "docs/planear/budget.md": "41e0cfe55d9adba56c617af8a91258e4cb847b2b",
+        "docs/planear/canais.md": "1e91ff5bf47f51ca3a0c998b007fd2647035277a",
+        "docs/planear/objetivos-e-publico.md": "5275dc86f950d5d50eb13e3ea3d90dee430b2958",
+        "docusaurus.config.js": "7707377ef7d827be0d23b4e81728c202fcd4cbb7",
+        "package-lock.json": "1b3434be9875ea8664a66ff9a05a91d16f86fa32",
+        "package.json": "1875ee239bd180a182543c27cb6c704146dd3b26",
+        "sidebars.js": "41293bd696f4270e377a24505cd91effea6d658d",
+        "src/css/custom.css": "44335ef42ef383c47c30bd40d19588c3e7f2781d",
+        "src/pages/index.js": "0ab374204e68fdcf45baede9d30f9770c6f74413",
+        "src/pages/index.module.css": "9f71a5da775bd99379fa5c4d5bb73dc816d78bdd",
+        "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
+        "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"
+      }
+    },
+    {
+      "id": "1.2",
+      "titulo": "Página inicial e calculadora de métricas",
+      "ramo": "feature/1.2-pagina-inicial-e-calculadora",
+      "commits": [
+        {
+          "numero": 1,
+          "mensagem": "feat: mostrar na página inicial as etapas de uma campanha e a aplicação",
+          "ficheiros": [
+            "src/components/Etapas/index.js",
+            "src/components/Etapas/styles.module.css",
+            "src/pages/index.js",
+            "src/pages/index.module.css"
+          ],
+          "apagar": [],
+          "tree_antes": "649f25cc7490e304a58163a35c9285436b40288d",
+          "tree_depois": "6b2362b5910b15e1c9bbe5866ba3409101150499"
+        },
+        {
+          "numero": 2,
+          "mensagem": "feat: acrescentar a calculadora de métricas",
+          "ficheiros": [
+            "src/components/Calculadora/index.js",
+            "src/components/Calculadora/styles.module.css",
+            "src/pages/calculadora.mdx"
+          ],
+          "apagar": [],
+          "tree_antes": "6b2362b5910b15e1c9bbe5866ba3409101150499",
+          "tree_depois": "c52232fc6f62ce60fbbdea0590a772385dbece4b"
+        },
+        {
+          "numero": 3,
+          "mensagem": "feat: ligar a calculadora no menu, no rodapé, na página inicial e nas métricas",
+          "ficheiros": [
+            "docs/executar-e-medir/metricas.md",
+            "docusaurus.config.js",
+            "src/pages/index.js",
+            "src/pages/index.module.css"
+          ],
+          "apagar": [],
+          "tree_antes": "c52232fc6f62ce60fbbdea0590a772385dbece4b",
+          "tree_depois": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd"
+        }
+      ],
+      "ficheiros_finais": {
+        ".gitattributes": "d64e0070a7fae387686517d539705a15dc5d9dca",
+        ".github/ISSUE_TEMPLATE/bug.md": "2c9a5c702de1cc2facea9ae42c6853aa4ab6b1fa",
+        ".github/ISSUE_TEMPLATE/tarefa.md": "965224ba18057cded53ef14be4b6dd7069680c8e",
+        ".github/pull_request_template.md": "5f6f16058f1f3105b2fc51d3f4b59cb88a27495d",
+        ".github/workflows/publicar.yml": "ae3a3b1b10fe4a31923eebd75fd31b57162183ee",
+        ".github/workflows/verificar.yml": "8f077523d70b9e1a591234439db2807ca51d1b09",
+        ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
+        "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
+        "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
+        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
+        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
+        "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
+        "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
+        "docs/executar-e-medir/_category_.json": "0d7087343309a34d5e03e12f63a20fd954950f29",
+        "docs/executar-e-medir/criativos-e-aprovacao.md": "8295e34c7bf91faea12ecaa597e53a1c883866d9",
+        "docs/executar-e-medir/metricas.md": "9119ff794ba665fd544d0a83f5a45f70e5527549",
+        "docs/glossario.md": "e5dc034a4e0c14e2809fa3b7b0f84b3ca3a5765b",
+        "docs/intro.md": "654bb7d047684d154766a383979f63bd262173d5",
+        "docs/o-que-e-uma-campanha.md": "d2a55ca25879233af91705a0d408f9400c9687b5",
+        "docs/planear/_category_.json": "9f6228e3a1b643eeb0f8b2807bf6cbfeb4c64c20",
+        "docs/planear/budget.md": "41e0cfe55d9adba56c617af8a91258e4cb847b2b",
+        "docs/planear/canais.md": "1e91ff5bf47f51ca3a0c998b007fd2647035277a",
+        "docs/planear/objetivos-e-publico.md": "5275dc86f950d5d50eb13e3ea3d90dee430b2958",
+        "docusaurus.config.js": "3a0a847b0c9dbbca747fe7efaea3f516b7b33099",
+        "package-lock.json": "1b3434be9875ea8664a66ff9a05a91d16f86fa32",
+        "package.json": "1875ee239bd180a182543c27cb6c704146dd3b26",
+        "sidebars.js": "41293bd696f4270e377a24505cd91effea6d658d",
+        "src/components/Calculadora/index.js": "9c732c3e4afad9b04a3f3ec62eb0f9b4e0fe1074",
+        "src/components/Calculadora/styles.module.css": "06e733be0d8bff7a864e994ec98a516fcd050933",
+        "src/components/Etapas/index.js": "dd18ceed8000ec9658f0baf0589173a2ba47622b",
+        "src/components/Etapas/styles.module.css": "8fb273711885874a2ac540847b8d6e756881280b",
+        "src/css/custom.css": "44335ef42ef383c47c30bd40d19588c3e7f2781d",
+        "src/pages/calculadora.mdx": "769ddc5bf934fa116a12ecb226ec28f91e206116",
+        "src/pages/index.js": "81c2454e01db948320bb1e1dd1c738c93d33c63d",
+        "src/pages/index.module.css": "b2b9e3e592f38add2e191e4af185f242a73593de",
+        "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
+        "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"
+      }
+    },
+    {
+      "id": "1.3",
+      "titulo": "Blog e página Sobre nós",
+      "ramo": "feature/1.3-blog-e-sobre-nos",
+      "commits": [
+        {
+          "numero": 1,
+          "mensagem": "docs: acrescentar as etiquetas do blog e o artigo dos cinco erros",
+          "ficheiros": [
+            "blog/2026-12-20-cinco-erros.md",
+            "blog/tags.yml"
+          ],
+          "apagar": [],
+          "tree_antes": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd",
+          "tree_depois": "a24867648d26cbc0f66dbee2d4b6534f6c6d6d74"
+        },
+        {
+          "numero": 2,
+          "mensagem": "docs: escrever o estudo de caso da campanha de Natal",
+          "ficheiros": [
+            "blog/2026-12-20-campanha-de-natal.md"
+          ],
+          "apagar": [],
+          "tree_antes": "a24867648d26cbc0f66dbee2d4b6534f6c6d6d74",
+          "tree_depois": "d32b64c352e29ba05e18c227e871583aaf41aca4"
+        },
+        {
+          "numero": 3,
+          "mensagem": "feat: acrescentar a página Sobre nós",
+          "ficheiros": [
+            "docusaurus.config.js",
+            "src/pages/sobre.md"
+          ],
+          "apagar": [],
+          "tree_antes": "d32b64c352e29ba05e18c227e871583aaf41aca4",
+          "tree_depois": "c1eba617edcd63e5d9e1957e8ce0cdb845031718"
+        }
+      ],
+      "ficheiros_finais": {
+        ".gitattributes": "d64e0070a7fae387686517d539705a15dc5d9dca",
+        ".github/ISSUE_TEMPLATE/bug.md": "2c9a5c702de1cc2facea9ae42c6853aa4ab6b1fa",
+        ".github/ISSUE_TEMPLATE/tarefa.md": "965224ba18057cded53ef14be4b6dd7069680c8e",
+        ".github/pull_request_template.md": "5f6f16058f1f3105b2fc51d3f4b59cb88a27495d",
+        ".github/workflows/publicar.yml": "ae3a3b1b10fe4a31923eebd75fd31b57162183ee",
+        ".github/workflows/verificar.yml": "8f077523d70b9e1a591234439db2807ca51d1b09",
+        ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
+        "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
+        "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
+        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
+        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "blog/2026-12-20-campanha-de-natal.md": "c5d469ce70f1e88f69d9cbc4610061943d6d51b8",
+        "blog/2026-12-20-cinco-erros.md": "8931fdec442a36708a6c1983b472e7d2a91874a5",
+        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/tags.yml": "b74faae38fc08317da2c7aaab330782422be2ef8",
+        "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
+        "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
+        "docs/executar-e-medir/_category_.json": "0d7087343309a34d5e03e12f63a20fd954950f29",
+        "docs/executar-e-medir/criativos-e-aprovacao.md": "8295e34c7bf91faea12ecaa597e53a1c883866d9",
+        "docs/executar-e-medir/metricas.md": "9119ff794ba665fd544d0a83f5a45f70e5527549",
+        "docs/glossario.md": "e5dc034a4e0c14e2809fa3b7b0f84b3ca3a5765b",
+        "docs/intro.md": "654bb7d047684d154766a383979f63bd262173d5",
+        "docs/o-que-e-uma-campanha.md": "d2a55ca25879233af91705a0d408f9400c9687b5",
+        "docs/planear/_category_.json": "9f6228e3a1b643eeb0f8b2807bf6cbfeb4c64c20",
+        "docs/planear/budget.md": "41e0cfe55d9adba56c617af8a91258e4cb847b2b",
+        "docs/planear/canais.md": "1e91ff5bf47f51ca3a0c998b007fd2647035277a",
+        "docs/planear/objetivos-e-publico.md": "5275dc86f950d5d50eb13e3ea3d90dee430b2958",
+        "docusaurus.config.js": "39609bd3ada14eb384682474b4178d6859681934",
+        "package-lock.json": "1b3434be9875ea8664a66ff9a05a91d16f86fa32",
+        "package.json": "1875ee239bd180a182543c27cb6c704146dd3b26",
+        "sidebars.js": "41293bd696f4270e377a24505cd91effea6d658d",
+        "src/components/Calculadora/index.js": "9c732c3e4afad9b04a3f3ec62eb0f9b4e0fe1074",
+        "src/components/Calculadora/styles.module.css": "06e733be0d8bff7a864e994ec98a516fcd050933",
+        "src/components/Etapas/index.js": "dd18ceed8000ec9658f0baf0589173a2ba47622b",
+        "src/components/Etapas/styles.module.css": "8fb273711885874a2ac540847b8d6e756881280b",
+        "src/css/custom.css": "44335ef42ef383c47c30bd40d19588c3e7f2781d",
+        "src/pages/calculadora.mdx": "769ddc5bf934fa116a12ecb226ec28f91e206116",
+        "src/pages/index.js": "81c2454e01db948320bb1e1dd1c738c93d33c63d",
+        "src/pages/index.module.css": "b2b9e3e592f38add2e191e4af185f242a73593de",
+        "src/pages/sobre.md": "b816e97d820462c1e7f12f032b19c833d3c27266",
+        "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
+        "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"
+      }
+    },
+    {
+      "id": "1.4",
+      "titulo": "Release v1.0.0",
+      "ramo": "release/v1.0.0",
+      "commits": [
+        {
+          "numero": 1,
+          "mensagem": "chore(release): passar a versão para 1.0.0",
+          "ficheiros": [
+            "package-lock.json",
+            "package.json"
+          ],
+          "apagar": [],
+          "tree_antes": "c1eba617edcd63e5d9e1957e8ce0cdb845031718",
+          "tree_depois": "4c3cec64135e64ddf27a3d42db1950caba4df37a"
+        },
+        {
+          "numero": 2,
+          "mensagem": "docs(release): registar as alterações da versão 1.0.0",
+          "ficheiros": [
+            "CHANGELOG.md"
+          ],
+          "apagar": [],
+          "tree_antes": "4c3cec64135e64ddf27a3d42db1950caba4df37a",
+          "tree_depois": "848333a3868b7614d813cc0fcc54329e149f8ad1"
+        },
+        {
+          "numero": 3,
+          "mensagem": "docs(release): atualizar o README para a versão 1.0.0",
+          "ficheiros": [
+            "README.md"
+          ],
+          "apagar": [],
+          "tree_antes": "848333a3868b7614d813cc0fcc54329e149f8ad1",
+          "tree_depois": "a5363f1a0b80b3e406b2782d959a398885477eef"
+        }
+      ],
+      "ficheiros_finais": {
+        ".gitattributes": "d64e0070a7fae387686517d539705a15dc5d9dca",
+        ".github/ISSUE_TEMPLATE/bug.md": "2c9a5c702de1cc2facea9ae42c6853aa4ab6b1fa",
+        ".github/ISSUE_TEMPLATE/tarefa.md": "965224ba18057cded53ef14be4b6dd7069680c8e",
+        ".github/pull_request_template.md": "5f6f16058f1f3105b2fc51d3f4b59cb88a27495d",
+        ".github/workflows/publicar.yml": "ae3a3b1b10fe4a31923eebd75fd31b57162183ee",
+        ".github/workflows/verificar.yml": "8f077523d70b9e1a591234439db2807ca51d1b09",
+        ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
+        "CHANGELOG.md": "debabd0af327807c9938e93bc19a83514009e726",
+        "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
+        "README.md": "b374e6ecb2636376967960392ebd505ad8d0429c",
+        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "blog/2026-12-20-campanha-de-natal.md": "c5d469ce70f1e88f69d9cbc4610061943d6d51b8",
+        "blog/2026-12-20-cinco-erros.md": "8931fdec442a36708a6c1983b472e7d2a91874a5",
+        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/tags.yml": "b74faae38fc08317da2c7aaab330782422be2ef8",
+        "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
+        "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
+        "docs/executar-e-medir/_category_.json": "0d7087343309a34d5e03e12f63a20fd954950f29",
+        "docs/executar-e-medir/criativos-e-aprovacao.md": "8295e34c7bf91faea12ecaa597e53a1c883866d9",
+        "docs/executar-e-medir/metricas.md": "9119ff794ba665fd544d0a83f5a45f70e5527549",
+        "docs/glossario.md": "e5dc034a4e0c14e2809fa3b7b0f84b3ca3a5765b",
+        "docs/intro.md": "654bb7d047684d154766a383979f63bd262173d5",
+        "docs/o-que-e-uma-campanha.md": "d2a55ca25879233af91705a0d408f9400c9687b5",
+        "docs/planear/_category_.json": "9f6228e3a1b643eeb0f8b2807bf6cbfeb4c64c20",
+        "docs/planear/budget.md": "41e0cfe55d9adba56c617af8a91258e4cb847b2b",
+        "docs/planear/canais.md": "1e91ff5bf47f51ca3a0c998b007fd2647035277a",
+        "docs/planear/objetivos-e-publico.md": "5275dc86f950d5d50eb13e3ea3d90dee430b2958",
+        "docusaurus.config.js": "39609bd3ada14eb384682474b4178d6859681934",
+        "package-lock.json": "5cb9049099c50472b738740d54c7d6a489c9fefc",
+        "package.json": "34df12bbb94816b782c59e416cab11775df0740b",
+        "sidebars.js": "41293bd696f4270e377a24505cd91effea6d658d",
+        "src/components/Calculadora/index.js": "9c732c3e4afad9b04a3f3ec62eb0f9b4e0fe1074",
+        "src/components/Calculadora/styles.module.css": "06e733be0d8bff7a864e994ec98a516fcd050933",
+        "src/components/Etapas/index.js": "dd18ceed8000ec9658f0baf0589173a2ba47622b",
+        "src/components/Etapas/styles.module.css": "8fb273711885874a2ac540847b8d6e756881280b",
+        "src/css/custom.css": "44335ef42ef383c47c30bd40d19588c3e7f2781d",
+        "src/pages/calculadora.mdx": "769ddc5bf934fa116a12ecb226ec28f91e206116",
+        "src/pages/index.js": "81c2454e01db948320bb1e1dd1c738c93d33c63d",
+        "src/pages/index.module.css": "b2b9e3e592f38add2e191e4af185f242a73593de",
+        "src/pages/sobre.md": "b816e97d820462c1e7f12f032b19c833d3c27266",
+        "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
+        "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"
+      }
+    }
+  ]
+}

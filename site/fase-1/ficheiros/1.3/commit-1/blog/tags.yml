@@ -1,0 +1,25 @@
+# Etiquetas do blog. Um artigo só pode usar etiquetas definidas aqui.
+novidades:
+  label: Novidades
+  permalink: /novidades
+  description: Notícias sobre o site
+
+dicas:
+  label: Dicas
+  permalink: /dicas
+  description: Conselhos práticos para quem gere campanhas
+
+planeamento:
+  label: Planeamento
+  permalink: /planeamento
+  description: Objetivos, público, canais e budget
+
+metricas:
+  label: Métricas
+  permalink: /metricas
+  description: Como medir os resultados de uma campanha
+
+estudo-de-caso:
+  label: Estudo de caso
+  permalink: /estudo-de-caso
+  description: Uma campanha contada do princípio ao fim
