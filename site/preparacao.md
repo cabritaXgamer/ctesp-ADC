@@ -2,16 +2,16 @@
 
 Faz-se **uma só vez**, antes da Fase 0 do site. No fim, cada pessoa tem a pasta do repositório do site ao lado da pasta do repositório de trabalho, e o repositório do site está pronto para receber trabalho e para ser publicado no GitHub Pages.
 
-- **Parte A** — Tomas e Ricardo, cada um no seu computador.
+- **Parte A** — Ricardo, no seu computador.
 - **Parte B** — só Fabio, que cria o repositório do site.
 
-**Ordem:** Fabio faz primeiro a Parte B. Só depois as outras duas pessoas fazem a Parte A, porque precisam do convite e do repositório já criado.
+**Ordem:** Fabio faz primeiro a Parte B. Só depois Ricardo faz a Parte A, porque precisa do convite e do repositório já criado.
 
 É o mesmo método do TP2: os ficheiros de cada commit estão preparados no repositório de trabalho (`ctesp-ADC`, agora na subpasta `site`) e cada pessoa copia-os, grava-os em seu nome e passa pelo ciclo issue, ramo, pull request, revisão e merge. Se algum termo não for claro, vê [O que é o quê](../conceitos.md).
 
 ---
 
-## Parte A — Tomas e Ricardo
+## Parte A — Ricardo
 
 ### Passo A1 — Confirma as ferramentas
 
@@ -149,13 +149,11 @@ python ../ctesp-ADC/site/copiar.py
 
 **Deves ver** `Pastas no sítio certo.`
 
-### Passo B4 — Adiciona as outras duas pessoas
+### Passo B4 — Adiciona o Ricardo
 
 **a)** Abre https://github.com/Blive77/ADC-Site/settings/access
 
-**b)** Clica em **Add people**, escreve `GLKIIRA` e confirma.
-
-**c)** Repete para `CabritaXgamer`.
+**b)** Clica em **Add people**, escreve `CabritaXgamer` e confirma.
 
 ### Passo B5 — Liga o GitHub Pages
 
@@ -216,4 +214,4 @@ O GitHub só deixa publicar o site a partir de ramos autorizados. Como o ramo pr
 
 ### Passo B10 — Avisa o grupo
 
-Diz às outras duas pessoas que já podem fazer a Parte A. Quando as três tiverem terminado, começa a [Fase 0](fase-0/README.md).
+Diz ao Ricardo que já pode fazer a Parte A. Quando os dois tiverem terminado, começa a [Fase 0](fase-0/README.md).

@@ -18,7 +18,6 @@ Cada pessoa segue a sua página, do primeiro ao último passo.
 | Pessoa | Página |
 |---|---|
 | Fabio | [fabio.md](fabio.md) |
-| Tomas | [tomas.md](tomas.md) |
 | Ricardo | [ricardo.md](ricardo.md) |
 
 Os termos usados estão explicados em [O que é o quê](../../conceitos.md).
@@ -30,15 +29,15 @@ As unidades assentam umas nas outras, por isso o trabalho é feito à vez, por e
 | Vez | Quem | O que faz | Onde está explicado |
 |---|---|---|---|
 | 1 | Fabio | Fazer a unidade 1.1 — Guia da gestão de campanhas | [fabio.md](fabio.md), passos 1 a 10 |
-| 2 | Tomas | Rever e juntar a unidade 1.1 (de Fabio) | [tomas.md](tomas.md), passos 1 a 7 |
-| 3 | Tomas | Fazer a unidade 1.2 — Página inicial e calculadora de métricas | [tomas.md](tomas.md), passos 8 a 17 |
-| 4 | Ricardo | Rever e juntar a unidade 1.2 (de Tomas) | [ricardo.md](ricardo.md), passos 1 a 7 |
-| 5 | Ricardo | Fazer a unidade 1.3 — Blog e página Sobre nós | [ricardo.md](ricardo.md), passos 8 a 17 |
-| 6 | Fabio | Rever e juntar a unidade 1.3 (de Ricardo) | [fabio.md](fabio.md), passos 11 a 17 |
-| 7 | Ricardo | Preparar a release v1.0.0 | [ricardo.md](ricardo.md), passos 18 a 26 |
-| 8 | Fabio | Rever a release v1.0.0 e juntá-la ao main | [fabio.md](fabio.md), passos 18 a 25 |
-| 9 | Ricardo | Publicar a release v1.0.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 27 a 32 |
-| 10 | Fabio | Juntar a release v1.0.0 ao develop | [fabio.md](fabio.md), passos 26 a 29 |
+| 2 | Ricardo | Rever e juntar a unidade 1.1 (de Fabio) | [ricardo.md](ricardo.md), passos 1 a 7 |
+| 3 | Ricardo | Fazer a unidade 1.2 — Página inicial e calculadora de métricas | [ricardo.md](ricardo.md), passos 8 a 17 |
+| 4 | Fabio | Rever e juntar a unidade 1.2 (de Ricardo) | [fabio.md](fabio.md), passos 11 a 17 |
+| 5 | Ricardo | Fazer a unidade 1.3 — Blog e página Sobre nós | [ricardo.md](ricardo.md), passos 18 a 27 |
+| 6 | Fabio | Rever e juntar a unidade 1.3 (de Ricardo) | [fabio.md](fabio.md), passos 18 a 24 |
+| 7 | Ricardo | Preparar a release v1.0.0 | [ricardo.md](ricardo.md), passos 28 a 36 |
+| 8 | Fabio | Rever a release v1.0.0 e juntá-la ao main | [fabio.md](fabio.md), passos 25 a 32 |
+| 9 | Ricardo | Publicar a release v1.0.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 37 a 42 |
+| 10 | Fabio | Juntar a release v1.0.0 ao develop | [fabio.md](fabio.md), passos 33 a 36 |
 
 ## Onde estão os ficheiros
 

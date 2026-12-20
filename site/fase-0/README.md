@@ -15,7 +15,6 @@ Cada pessoa segue a sua página, do primeiro ao último passo.
 | Pessoa | Página |
 |---|---|
 | Fabio | [fabio.md](fabio.md) |
-| Tomas | [tomas.md](tomas.md) |
 | Ricardo | [ricardo.md](ricardo.md) |
 
 Os termos usados estão explicados em [O que é o quê](../../conceitos.md).
@@ -27,13 +26,13 @@ As unidades assentam umas nas outras, por isso o trabalho é feito à vez, por e
 | Vez | Quem | O que faz | Onde está explicado |
 |---|---|---|---|
 | 1 | Fabio | Fazer a unidade 0.1 — Criar o site com o Docusaurus | [fabio.md](fabio.md), passos 1 a 10 |
-| 2 | Tomas | Rever e juntar a unidade 0.1 (de Fabio) | [tomas.md](tomas.md), passos 1 a 7 |
-| 3 | Tomas | Fazer a unidade 0.2 — Publicação no GitHub Pages e README | [tomas.md](tomas.md), passos 8 a 17 |
-| 4 | Ricardo | Rever e juntar a unidade 0.2 (de Tomas) | [ricardo.md](ricardo.md), passos 1 a 7 |
-| 5 | Ricardo | Preparar a release v0.1.0 | [ricardo.md](ricardo.md), passos 8 a 16 |
-| 6 | Fabio | Rever a release v0.1.0 e juntá-la ao main | [fabio.md](fabio.md), passos 11 a 18 |
-| 7 | Ricardo | Publicar a release v0.1.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 17 a 22 |
-| 8 | Fabio | Juntar a release v0.1.0 ao develop | [fabio.md](fabio.md), passos 19 a 22 |
+| 2 | Ricardo | Rever e juntar a unidade 0.1 (de Fabio) | [ricardo.md](ricardo.md), passos 1 a 7 |
+| 3 | Fabio | Fazer a unidade 0.2 — Publicação no GitHub Pages e README | [fabio.md](fabio.md), passos 11 a 20 |
+| 4 | Ricardo | Rever e juntar a unidade 0.2 (de Fabio) | [ricardo.md](ricardo.md), passos 8 a 14 |
+| 5 | Ricardo | Preparar a release v0.1.0 | [ricardo.md](ricardo.md), passos 15 a 23 |
+| 6 | Fabio | Rever a release v0.1.0 e juntá-la ao main | [fabio.md](fabio.md), passos 21 a 28 |
+| 7 | Ricardo | Publicar a release v0.1.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 24 a 29 |
+| 8 | Fabio | Juntar a release v0.1.0 ao develop | [fabio.md](fabio.md), passos 29 a 32 |
 
 ## Onde estão os ficheiros
 

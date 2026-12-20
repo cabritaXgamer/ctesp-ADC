@@ -31,15 +31,15 @@
           ],
           "apagar": [],
           "tree_antes": "65a98e97f89eedf7996b82b014669941b609e65f",
-          "tree_depois": "4334de3fe14deab79ffd9b9d1b64aebf460c68b3"
+          "tree_depois": "6639ebb46124a72eb927a33c1ec1014530384561"
         }
       ],
       "ficheiros_finais": {
         ".gitattributes": "d64e0070a7fae387686517d539705a15dc5d9dca",
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "README.md": "bce6eb2fc10850445197ede92f070a503b91b2de",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
         "docs/intro.md": "8d1a5fc4d3780e68cf5be6e9f22df80662286c1a",
         "docusaurus.config.js": "4db501aa878186ff8cfd1472a2d2597122cd8e01",
@@ -72,8 +72,8 @@
             "README.md"
           ],
           "apagar": [],
-          "tree_antes": "4334de3fe14deab79ffd9b9d1b64aebf460c68b3",
-          "tree_depois": "86cb903e3a8f0fcb38816691c075557de0c9fee1"
+          "tree_antes": "6639ebb46124a72eb927a33c1ec1014530384561",
+          "tree_depois": "f1813b0238d899003b1aaac4d3ae5767d86bab26"
         }
       ],
       "ficheiros_finais": {
@@ -85,9 +85,9 @@
         ".github/workflows/verificar.yml": "8f077523d70b9e1a591234439db2807ca51d1b09",
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "5b72947e2f6a0481791bf750938de70f8a88de21",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "README.md": "81c0a785b193e822e081b50ba2f827c20da22959",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
         "docs/intro.md": "8d1a5fc4d3780e68cf5be6e9f22df80662286c1a",
         "docusaurus.config.js": "4db501aa878186ff8cfd1472a2d2597122cd8e01",
@@ -117,8 +117,8 @@
             "package.json"
           ],
           "apagar": [],
-          "tree_antes": "86cb903e3a8f0fcb38816691c075557de0c9fee1",
-          "tree_depois": "bc79e1f880022832be641d332d87473cb63c16aa"
+          "tree_antes": "f1813b0238d899003b1aaac4d3ae5767d86bab26",
+          "tree_depois": "2b0df8e44d0b95093d67b419441b07ac9b9e8a91"
         }
       ],
       "ficheiros_finais": {
@@ -131,9 +131,9 @@
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "README.md": "988d7793d49e2e30bcb6aafc12a4f947c45f36d3",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
         "docs/intro.md": "8d1a5fc4d3780e68cf5be6e9f22df80662286c1a",
         "docusaurus.config.js": "4db501aa878186ff8cfd1472a2d2597122cd8e01",

@@ -20,9 +20,10 @@ Se algum termo não for claro, vê [O que é o quê](../../conceitos.md). A orde
 | Passos | O que fazes | Quando |
 |---|---|---|
 | 1 a 10 | Fazer a unidade 1.1 — Guia da gestão de campanhas | No início da fase |
-| 11 a 17 | Rever e juntar a unidade 1.3 (de Ricardo) | Quando Ricardo avisar |
-| 18 a 25 | Rever a release v1.0.0 e juntá-la ao main | Quando Ricardo avisar |
-| 26 a 29 | Juntar a release v1.0.0 ao develop | Quando Ricardo avisar |
+| 11 a 17 | Rever e juntar a unidade 1.2 (de Ricardo) | Quando Ricardo avisar |
+| 18 a 24 | Rever e juntar a unidade 1.3 (de Ricardo) | Quando Ricardo avisar |
+| 25 a 32 | Rever a release v1.0.0 e juntá-la ao main | Quando Ricardo avisar |
+| 33 a 36 | Juntar a release v1.0.0 ao develop | Quando Ricardo avisar |
 
 ---
 
@@ -185,7 +186,7 @@ O `push` envia o teu ramo e os teus commits para o repositório oficial no GitHu
 
 ### Passo 8 — Abre o pull request
 
-O pull request é o pedido para juntar o teu ramo ao `develop`. É nele que Tomas vai rever o teu trabalho.
+O pull request é o pedido para juntar o teu ramo ao `develop`. É nele que Ricardo vai rever o teu trabalho.
 
 **a)** Abre este link, que já traz o destino e o ramo escolhidos: https://github.com/Blive77/ADC-Site/compare/develop...feature/1.1-guia?expand=1
 
@@ -217,7 +218,7 @@ Closes #N
 
 **e)** Na coluna da direita, escolhe:
 
-- **Reviewers:** Tomas (no GitHub, `GLKIIRA`)
+- **Reviewers:** Ricardo (no GitHub, `CabritaXgamer`)
 - **Assignees:** tu
 - **Labels:** `tarefa`
 - **Milestone:** `Fase 1 — Conteúdo e entrega`
@@ -226,11 +227,11 @@ Closes #N
 
 **g)** No fundo da página aparecem as verificações automáticas (*Verificar o site / Construir o site*). Espera um ou dois minutos até ficarem com um visto verde.
 
-### Passo 9 — Avisa Tomas
+### Passo 9 — Avisa Ricardo
 
-Diz a Tomas que o pull request da unidade 1.1 está pronto para rever. A partir daqui é a vez de Tomas: [página de Tomas](tomas.md), passos 1 a 7.
+Diz a Ricardo que o pull request da unidade 1.1 está pronto para rever. A partir daqui é a vez de Ricardo: [página de Ricardo](ricardo.md), passos 1 a 7.
 
-### Passo 10 — Quando Tomas disser que juntou, arruma o teu computador
+### Passo 10 — Quando Ricardo disser que juntou, arruma o teu computador
 
 ```bash
 git switch develop
@@ -246,15 +247,15 @@ git branch -d feature/1.1-guia
 
 ---
 
-## Rever e juntar a unidade 1.3 — Blog e página Sobre nós
+## Rever e juntar a unidade 1.2 — Página inicial e calculadora de métricas
 
 Quem fez: Ricardo. Tu confirmas que funciona e juntas o trabalho ao `develop`.
 
 ### Passo 11 — Abre o pull request de Ricardo
 
-Faz este passo quando Ricardo te avisar que o pull request da unidade 1.3 está pronto.
+Faz este passo quando Ricardo te avisar que o pull request da unidade 1.2 está pronto.
 
-Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Blog e página Sobre nós**.
+Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Página inicial e calculadora de métricas**.
 
 ### Passo 12 — Lê as alterações
 
@@ -263,6 +264,114 @@ Clica no separador **Files changed**. A verde estão as linhas acrescentadas e a
 Não precisas de perceber todas as linhas. Percorre os ficheiros e confirma que correspondem ao que a descrição do pull request diz. Se tiveres uma dúvida sobre uma linha, passa o rato por cima do número da linha, clica no `+` azul e escreve a pergunta.
 
 ### Passo 13 — Experimenta no teu computador
+
+No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Ricardo:
+
+```bash
+git -C ../ctesp-ADC pull
+git fetch origin
+git switch feature/1.2-pagina-inicial-e-calculadora
+```
+
+| Comando | O que faz |
+|---|---|
+| `git -C ../ctesp-ADC pull` | Atualiza a pasta do repositório de trabalho. Sem isto, o `verificar.py` não conhece as unidades desta fase |
+| `git fetch origin` | Vai ver o que há de novo no GitHub, incluindo o ramo de Ricardo. Não mexe nos teus ficheiros |
+| `git switch feature/1.2-pagina-inicial-e-calculadora` | Cria no teu computador uma cópia desse ramo e muda para ela |
+
+**Deves ver** `Switched to a new branch 'feature/1.2-pagina-inicial-e-calculadora'`.
+
+Agora experimenta:
+
+```bash
+npm ci
+npm start
+```
+
+Abre http://localhost:3000/ADC-Site/ e confirma:
+
+- por baixo da faixa laranja aparecem três cartões: **Planear**, **Criar** e **Medir**. Cada um abre a página do guia respetiva;
+- mais abaixo, a faixa **Do guia à prática** com o botão **Conhecer a aplicação**;
+- no topo, o menu tem **Calculadora**.
+
+Abre a **Calculadora**. Com os valores iniciais, a linha do **ROAS** mostra `9,1` e a do **CPA** mostra `3,85 €`. Muda os **Cliques** para `0`: o CPC e a taxa de conversão passam a `—`. Clica em **Repor o exemplo**.
+
+Para parar o site, carrega em **Ctrl+C** no terminal.
+
+Confirma também:
+
+- Na página **Métricas** do guia aparece uma caixa verde a ligar para a calculadora.
+- No rodapé, na coluna **Guia**, aparecem **Métricas** e **Calculadora**.
+
+### Passo 14 — Aprova
+
+**a)** Na página do pull request, separador **Files changed**, clica no botão verde **Review changes** (em alguns ecrãs chama-se *Submit review*).
+
+**b)** Escreve o que verificaste, pelas tuas palavras. Por exemplo: que correste a aplicação, o que experimentaste e o que viste.
+
+**c)** Escolhe **Approve** e clica em **Submit review**.
+
+Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Ricardo. Não avances para o passo seguinte.
+
+### Passo 15 — Junta o pull request ao develop (merge)
+
+**a)** Volta ao separador **Conversation** e desce até ao fundo da página.
+
+**b)** Confirma que as verificações automáticas têm um visto verde.
+
+**c)** O botão verde tem de dizer **Merge pull request**. Se disser *Squash and merge* ou *Rebase and merge*, clica na seta ao lado e escolhe **Create a merge commit**.
+
+**d)** Clica em **Merge pull request** e depois em **Confirm merge**.
+
+**e)** Clica em **Delete branch**. O ramo já não é preciso: os commits ficaram no `develop`.
+
+**Deves ver** o símbolo roxo **Merged** no topo da página. As issues da unidade ficam fechadas sozinhas.
+
+### Passo 16 — Atualiza o teu computador e confirma o resultado
+
+```bash
+git switch develop
+git pull
+git branch -d feature/1.2-pagina-inicial-e-calculadora
+python ../ctesp-ADC/site/verificar.py 1.2
+```
+
+| Comando | O que faz |
+|---|---|
+| `git switch develop` | Volta ao ramo `develop` |
+| `git pull` | Traz do GitHub o `develop` com o pull request já junto |
+| `git branch -d feature/1.2-pagina-inicial-e-calculadora` | Apaga a cópia do ramo que criaste para experimentar |
+| `python ../ctesp-ADC/site/verificar.py 1.2` | Confirma que o `develop` do repositório oficial ficou igual ao original no fim da unidade 1.2 |
+
+**Deves ver** `Tudo certo: o ramo 'develop' está igual ao original no fim da unidade 1.2.`
+
+Se aparecer `ERRO`, não avancem. Copia a mensagem e passa-a a Fabio, para a enviar ao Claude.
+
+### Passo 17 — Avisa o grupo
+
+Diz a Ricardo que o pull request está junto e que já pode arrumar o computador (passo 17 da [página de Ricardo](ricardo.md)).
+
+Diz também a Ricardo que já pode avançar ([página de Ricardo](ricardo.md), passos 18 a 27).
+
+---
+
+## Rever e juntar a unidade 1.3 — Blog e página Sobre nós
+
+Quem fez: Ricardo. Tu confirmas que funciona e juntas o trabalho ao `develop`.
+
+### Passo 18 — Abre o pull request de Ricardo
+
+Faz este passo quando Ricardo te avisar que o pull request da unidade 1.3 está pronto.
+
+Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Blog e página Sobre nós**.
+
+### Passo 19 — Lê as alterações
+
+Clica no separador **Files changed**. A verde estão as linhas acrescentadas e a vermelho as retiradas.
+
+Não precisas de perceber todas as linhas. Percorre os ficheiros e confirma que correspondem ao que a descrição do pull request diz. Se tiveres uma dúvida sobre uma linha, passa o rato por cima do número da linha, clica no `+` azul e escreve a pergunta.
+
+### Passo 20 — Experimenta no teu computador
 
 No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Ricardo:
 
@@ -302,7 +411,7 @@ Confirma também:
 - Os dois artigos novos usam só etiquetas que estão no `blog/tags.yml`.
 - No rodapé, na coluna **Mais**, aparecem **Sobre nós** e **A aplicação no GitHub**.
 
-### Passo 14 — Aprova
+### Passo 21 — Aprova
 
 **a)** Na página do pull request, separador **Files changed**, clica no botão verde **Review changes** (em alguns ecrãs chama-se *Submit review*).
 
@@ -312,7 +421,7 @@ Confirma também:
 
 Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Ricardo. Não avances para o passo seguinte.
 
-### Passo 15 — Junta o pull request ao develop (merge)
+### Passo 22 — Junta o pull request ao develop (merge)
 
 **a)** Volta ao separador **Conversation** e desce até ao fundo da página.
 
@@ -326,7 +435,7 @@ Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, d
 
 **Deves ver** o símbolo roxo **Merged** no topo da página. As issues da unidade ficam fechadas sozinhas.
 
-### Passo 16 — Atualiza o teu computador e confirma o resultado
+### Passo 23 — Atualiza o teu computador e confirma o resultado
 
 ```bash
 git switch develop
@@ -346,11 +455,11 @@ python ../ctesp-ADC/site/verificar.py 1.3
 
 Se aparecer `ERRO`, não avancem. Copia a mensagem e passa-a a Fabio, para a enviar ao Claude.
 
-### Passo 17 — Avisa o grupo
+### Passo 24 — Avisa o grupo
 
-Diz a Ricardo que o pull request está junto e que já pode arrumar o computador (passo 17 da [página de Ricardo](ricardo.md)).
+Diz a Ricardo que o pull request está junto e que já pode arrumar o computador (passo 27 da [página de Ricardo](ricardo.md)).
 
-Diz também a Ricardo que já pode avançar ([página de Ricardo](ricardo.md), passos 18 a 26).
+Diz também a Ricardo que já pode avançar ([página de Ricardo](ricardo.md), passos 28 a 36).
 
 ---
 
@@ -358,19 +467,19 @@ Diz também a Ricardo que já pode avançar ([página de Ricardo](ricardo.md), p
 
 Quem fez: Ricardo. Tu confirmas que a versão está pronta e juntas o ramo da release ao `main`.
 
-### Passo 18 — Abre o pull request de Ricardo
+### Passo 25 — Abre o pull request de Ricardo
 
 Faz este passo quando Ricardo te avisar que o pull request da unidade 1.4 está pronto.
 
 Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Release v1.0.0**.
 
-### Passo 19 — Lê as alterações
+### Passo 26 — Lê as alterações
 
 Clica no separador **Files changed**. A verde estão as linhas acrescentadas e a vermelho as retiradas.
 
 Não precisas de perceber todas as linhas. Percorre os ficheiros e confirma que correspondem ao que a descrição do pull request diz. Se tiveres uma dúvida sobre uma linha, passa o rato por cima do número da linha, clica no `+` azul e escreve a pergunta.
 
-### Passo 20 — Experimenta no teu computador
+### Passo 27 — Experimenta no teu computador
 
 No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Ricardo:
 
@@ -402,7 +511,7 @@ Confirma também:
 - No separador **Files changed** aparecem quatro ficheiros: `package.json`, `package-lock.json`, `CHANGELOG.md` e `README.md`.
 - O `CHANGELOG.md` tem a secção `v1.0.0 — Conteúdo e entrega` por cima da `v0.1.0`.
 
-### Passo 21 — Aprova
+### Passo 28 — Aprova
 
 **a)** Na página do pull request, separador **Files changed**, clica no botão verde **Review changes** (em alguns ecrãs chama-se *Submit review*).
 
@@ -412,7 +521,7 @@ Confirma também:
 
 Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Ricardo. Não avances para o passo seguinte.
 
-### Passo 22 — Confirma que o pull request vai para o main
+### Passo 29 — Confirma que o pull request vai para o main
 
 Este é o único pull request da fase que não vai para o `develop`. Se for junto ao ramo errado, o `main` fica sem a versão e a tag fica no sítio errado.
 
@@ -420,7 +529,7 @@ Por baixo do título do pull request tem de estar escrito `... wants to merge 1 
 
 Se disser `into develop`, **não juntes**. Avisa Ricardo, que corrige o destino no botão **Edit**, à direita do título. Depois de corrigido, atualiza a página e confirma outra vez.
 
-### Passo 23 — Junta o pull request ao main (merge)
+### Passo 30 — Junta o pull request ao main (merge)
 
 **a)** Volta ao separador **Conversation** e desce até ao fundo da página.
 
@@ -434,7 +543,7 @@ Se disser `into develop`, **não juntes**. Avisa Ricardo, que corrige o destino 
 
 **Deves ver** o símbolo roxo **Merged** no topo da página.
 
-### Passo 24 — Arruma o teu computador
+### Passo 31 — Arruma o teu computador
 
 ```bash
 git switch develop
@@ -446,9 +555,9 @@ git branch -D release/v1.0.0
 | `git switch develop` | Volta ao ramo `develop` |
 | `git branch -D release/v1.0.0` | Apaga a cópia do ramo que criaste para experimentar. O `-D` maiúsculo é preciso porque o `develop` ainda não tem estes commits: chegam lá no pull request seguinte |
 
-### Passo 25 — Avisa Ricardo
+### Passo 32 — Avisa Ricardo
 
-Diz a Ricardo que a release v1.0.0 já está no `main`. A partir daqui é a vez de Ricardo: [página de Ricardo](ricardo.md), passos 27 a 32.
+Diz a Ricardo que a release v1.0.0 já está no `main`. A partir daqui é a vez de Ricardo: [página de Ricardo](ricardo.md), passos 37 a 42.
 
 ---
 
@@ -456,7 +565,7 @@ Diz a Ricardo que a release v1.0.0 já está no `main`. A partir daqui é a vez 
 
 É o último pull request da fase.
 
-### Passo 26 — Aprova o pull request que leva a release para o develop
+### Passo 33 — Aprova o pull request que leva a release para o develop
 
 Faz este passo quando Ricardo te avisar.
 
@@ -468,7 +577,7 @@ Faz este passo quando Ricardo te avisar.
 
 **d)** Clica em **Review changes**, escolhe **Approve** e clica em **Submit review**.
 
-### Passo 27 — Junta o pull request ao develop (merge)
+### Passo 34 — Junta o pull request ao develop (merge)
 
 **a)** Volta ao separador **Conversation** e desce até ao fundo da página.
 
@@ -482,7 +591,7 @@ Faz este passo quando Ricardo te avisar.
 
 **Deves ver** o símbolo roxo **Merged** no topo da página. A issue da release fica fechada sozinha.
 
-### Passo 28 — Atualiza o teu computador e confirma o resultado
+### Passo 35 — Atualiza o teu computador e confirma o resultado
 
 ```bash
 git switch develop
@@ -500,9 +609,9 @@ python ../ctesp-ADC/site/verificar.py 1.4
 
 Se aparecer `ERRO`, não avancem. Copia a mensagem e passa-a a Fabio, para a enviar ao Claude.
 
-### Passo 29 — Avisa o grupo
+### Passo 36 — Avisa o grupo
 
-Diz a Ricardo que a release está no `develop` e que já pode arrumar o computador (passo 32 da [página de Ricardo](ricardo.md)).
+Diz a Ricardo que a release está no `develop` e que já pode arrumar o computador (passo 42 da [página de Ricardo](ricardo.md)).
 
 Esta era a última vez da fase. Falta o fecho, descrito na [página da fase](README.md).
 

@@ -5,12 +5,11 @@ description: Quem fez este site, porquê e como foi feito.
 
 # Sobre nós
 
-Somos três alunos do Instituto Superior de Engenharia da Universidade do Algarve. Fizemos este site no terceiro trabalho prático da unidade curricular de **Ambientes de Desenvolvimento Colaborativo**.
+Somos dois alunos do Instituto Superior de Engenharia da Universidade do Algarve. Fizemos este site no terceiro trabalho prático da unidade curricular de **Ambientes de Desenvolvimento Colaborativo**.
 
 | Nome | No GitHub |
 |---|---|
 | Fabio | [@blive77](https://github.com/blive77) |
-| Tomas | [@GLKIIRA](https://github.com/GLKIIRA) |
 | Ricardo | [@CabritaXgamer](https://github.com/CabritaXgamer) |
 
 ## Porquê este tema

@@ -10,10 +10,12 @@
   "nota_tag": "",
   "verificacao_final": "`npm run build` termina com `[SUCCESS]`",
   "dono": "Fabio",
-  "membros": ["Fabio", "Tomas", "Ricardo"],
+  "membros": [
+    "Fabio",
+    "Ricardo"
+  ],
   "utilizadores": {
     "Fabio": "blive77",
-    "Tomas": "GLKIIRA",
     "Ricardo": "CabritaXgamer"
   }
 }

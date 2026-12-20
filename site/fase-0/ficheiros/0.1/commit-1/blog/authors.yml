@@ -1,4 +1,4 @@
-# Autores do blog. Cada artigo indica os seus autores pela chave (fabio, tomas, ricardo).
+# Autores do blog. Cada artigo indica os seus autores pela chave (fabio, ricardo).
 fabio:
   name: Fabio
   title: Equipa do projeto
@@ -6,14 +6,6 @@ fabio:
   image_url: https://github.com/blive77.png
   socials:
     github: blive77
-
-tomas:
-  name: Tomas
-  title: Equipa do projeto
-  url: https://github.com/GLKIIRA
-  image_url: https://github.com/GLKIIRA.png
-  socials:
-    github: GLKIIRA
 
 ricardo:
   name: Ricardo

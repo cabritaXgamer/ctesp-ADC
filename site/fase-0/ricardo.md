@@ -19,21 +19,22 @@ Se algum termo não for claro, vê [O que é o quê](../../conceitos.md). A orde
 
 | Passos | O que fazes | Quando |
 |---|---|---|
-| 1 a 7 | Rever e juntar a unidade 0.2 (de Tomas) | Quando Tomas avisar |
-| 8 a 16 | Preparar a release v0.1.0 | A seguir ao teu passo anterior |
-| 17 a 22 | Publicar a release v0.1.0 e pedir o regresso ao develop | Quando Fabio avisar |
+| 1 a 7 | Rever e juntar a unidade 0.1 (de Fabio) | Quando Fabio avisar |
+| 8 a 14 | Rever e juntar a unidade 0.2 (de Fabio) | Quando Fabio avisar |
+| 15 a 23 | Preparar a release v0.1.0 | A seguir ao teu passo anterior |
+| 24 a 29 | Publicar a release v0.1.0 e pedir o regresso ao develop | Quando Fabio avisar |
 
 ---
 
-## Rever e juntar a unidade 0.2 — Publicação no GitHub Pages e README
+## Rever e juntar a unidade 0.1 — Criar o site com o Docusaurus
 
-Quem fez: Tomas. Tu confirmas que funciona e juntas o trabalho ao `develop`.
+Quem fez: Fabio. Tu confirmas que funciona e juntas o trabalho ao `develop`.
 
-### Passo 1 — Abre o pull request de Tomas
+### Passo 1 — Abre o pull request de Fabio
 
-Faz este passo quando Tomas te avisar que o pull request da unidade 0.2 está pronto.
+Faz este passo quando Fabio te avisar que o pull request da unidade 0.1 está pronto.
 
-Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Publicação no GitHub Pages e README**.
+Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Criar o site com o Docusaurus**.
 
 ### Passo 2 — Lê as alterações
 
@@ -43,7 +44,130 @@ Não precisas de perceber todas as linhas. Percorre os ficheiros e confirma que 
 
 ### Passo 3 — Experimenta no teu computador
 
-No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Tomas:
+No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Fabio:
+
+```bash
+git -C ../ctesp-ADC pull
+git fetch origin
+git switch feature/0.1-criar-o-site
+```
+
+| Comando | O que faz |
+|---|---|
+| `git -C ../ctesp-ADC pull` | Atualiza a pasta do repositório de trabalho. Sem isto, o `verificar.py` não conhece as unidades desta fase |
+| `git fetch origin` | Vai ver o que há de novo no GitHub, incluindo o ramo de Fabio. Não mexe nos teus ficheiros |
+| `git switch feature/0.1-criar-o-site` | Cria no teu computador uma cópia desse ramo e muda para ela |
+
+**Deves ver** `Switched to a new branch 'feature/0.1-criar-o-site'`.
+
+Agora experimenta:
+
+Instala as dependências do site. Da primeira vez demora alguns minutos:
+
+```bash
+npm ci
+```
+
+**Deves ver**, no fim, uma linha como `added 1234 packages`. Avisos a começar por `npm warn` podem ser ignorados.
+
+Constrói o site:
+
+```bash
+npm run build
+```
+
+**Deves ver**, no fim, `[SUCCESS] Generated static files in "build".`
+
+Arranca o site no teu computador:
+
+```bash
+npm start
+```
+
+O browser abre em http://localhost:3000/ADC-Site/ (se não abrir, abre tu esse endereço). **Deves ver** uma faixa laranja com o título **Gestão de Campanhas** e o botão **Começar o guia**. Clica em **Guia** e em **Blog**, no topo, e confirma que as duas páginas abrem.
+
+Para parar o site, volta ao terminal e carrega em **Ctrl+C** (se perguntar `Terminate batch job (Y/N)?`, responde `Y`).
+
+Este pull request ainda não tem verificações automáticas: chegam na unidade 0.2. Se no fundo da página do pull request não aparecer nenhuma, é normal.
+
+Confirma também:
+
+- O `docusaurus.config.js` tem `baseUrl: '/ADC-Site/'` e `defaultLocale: 'pt-PT'`.
+- O `.gitignore` tem as linhas `/node_modules` e `/build`.
+- No separador **Files changed** não aparece a pasta `node_modules`.
+- Este pull request ainda não tem verificações automáticas (chegam na unidade 0.2). Quando o passo do merge pedir para confirmar o visto verde, avança.
+
+### Passo 4 — Aprova
+
+**a)** Na página do pull request, separador **Files changed**, clica no botão verde **Review changes** (em alguns ecrãs chama-se *Submit review*).
+
+**b)** Escreve o que verificaste, pelas tuas palavras. Por exemplo: que correste a aplicação, o que experimentaste e o que viste.
+
+**c)** Escolhe **Approve** e clica em **Submit review**.
+
+Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Fabio. Não avances para o passo seguinte.
+
+### Passo 5 — Junta o pull request ao develop (merge)
+
+**a)** Volta ao separador **Conversation** e desce até ao fundo da página.
+
+**b)** Confirma que as verificações automáticas têm um visto verde.
+
+**c)** O botão verde tem de dizer **Merge pull request**. Se disser *Squash and merge* ou *Rebase and merge*, clica na seta ao lado e escolhe **Create a merge commit**.
+
+**d)** Clica em **Merge pull request** e depois em **Confirm merge**.
+
+**e)** Clica em **Delete branch**. O ramo já não é preciso: os commits ficaram no `develop`.
+
+**Deves ver** o símbolo roxo **Merged** no topo da página. As issues da unidade ficam fechadas sozinhas.
+
+### Passo 6 — Atualiza o teu computador e confirma o resultado
+
+```bash
+git switch develop
+git pull
+git branch -d feature/0.1-criar-o-site
+python ../ctesp-ADC/site/verificar.py 0.1
+```
+
+| Comando | O que faz |
+|---|---|
+| `git switch develop` | Volta ao ramo `develop` |
+| `git pull` | Traz do GitHub o `develop` com o pull request já junto |
+| `git branch -d feature/0.1-criar-o-site` | Apaga a cópia do ramo que criaste para experimentar |
+| `python ../ctesp-ADC/site/verificar.py 0.1` | Confirma que o `develop` do repositório oficial ficou igual ao original no fim da unidade 0.1 |
+
+**Deves ver** `Tudo certo: o ramo 'develop' está igual ao original no fim da unidade 0.1.`
+
+Se aparecer `ERRO`, não avancem. Copia a mensagem e passa-a a Fabio, para a enviar ao Claude.
+
+### Passo 7 — Avisa o grupo
+
+Diz a Fabio que o pull request está junto e que já pode arrumar o computador (passo 10 da [página de Fabio](fabio.md)).
+
+Diz também a Fabio que já pode avançar ([página de Fabio](fabio.md), passos 11 a 20).
+
+---
+
+## Rever e juntar a unidade 0.2 — Publicação no GitHub Pages e README
+
+Quem fez: Fabio. Tu confirmas que funciona e juntas o trabalho ao `develop`.
+
+### Passo 8 — Abre o pull request de Fabio
+
+Faz este passo quando Fabio te avisar que o pull request da unidade 0.2 está pronto.
+
+Abre https://github.com/Blive77/ADC-Site/pulls e clica em **Publicação no GitHub Pages e README**.
+
+### Passo 9 — Lê as alterações
+
+Clica no separador **Files changed**. A verde estão as linhas acrescentadas e a vermelho as retiradas.
+
+Não precisas de perceber todas as linhas. Percorre os ficheiros e confirma que correspondem ao que a descrição do pull request diz. Se tiveres uma dúvida sobre uma linha, passa o rato por cima do número da linha, clica no `+` azul e escreve a pergunta.
+
+### Passo 10 — Experimenta no teu computador
+
+No terminal, dentro da pasta `ADC-Site`, atualiza a pasta de trabalho e traz o ramo de Fabio:
 
 ```bash
 git -C ../ctesp-ADC pull
@@ -54,7 +178,7 @@ git switch feature/0.2-publicacao
 | Comando | O que faz |
 |---|---|
 | `git -C ../ctesp-ADC pull` | Atualiza a pasta do repositório de trabalho. Sem isto, o `verificar.py` não conhece as unidades desta fase |
-| `git fetch origin` | Vai ver o que há de novo no GitHub, incluindo o ramo de Tomas. Não mexe nos teus ficheiros |
+| `git fetch origin` | Vai ver o que há de novo no GitHub, incluindo o ramo de Fabio. Não mexe nos teus ficheiros |
 | `git switch feature/0.2-publicacao` | Cria no teu computador uma cópia desse ramo e muda para ela |
 
 **Deves ver** `Switched to a new branch 'feature/0.2-publicacao'`.
@@ -77,7 +201,7 @@ Confirma também:
 - No separador **Checks** do pull request, a verificação **Construir o site** tem um visto verde.
 - O README abre bem: no separador **Files changed**, clica nos três pontos **…** do `README.md` e em **View file**. A caixa **Important** aparece no topo.
 
-### Passo 4 — Aprova
+### Passo 11 — Aprova
 
 **a)** Na página do pull request, separador **Files changed**, clica no botão verde **Review changes** (em alguns ecrãs chama-se *Submit review*).
 
@@ -85,9 +209,9 @@ Confirma também:
 
 **c)** Escolhe **Approve** e clica em **Submit review**.
 
-Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Tomas. Não avances para o passo seguinte.
+Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, descreve o problema e avisa Fabio. Não avances para o passo seguinte.
 
-### Passo 5 — Junta o pull request ao develop (merge)
+### Passo 12 — Junta o pull request ao develop (merge)
 
 **a)** Volta ao separador **Conversation** e desce até ao fundo da página.
 
@@ -101,7 +225,7 @@ Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, d
 
 **Deves ver** o símbolo roxo **Merged** no topo da página. As issues da unidade ficam fechadas sozinhas.
 
-### Passo 6 — Atualiza o teu computador e confirma o resultado
+### Passo 13 — Atualiza o teu computador e confirma o resultado
 
 ```bash
 git switch develop
@@ -121,11 +245,11 @@ python ../ctesp-ADC/site/verificar.py 0.2
 
 Se aparecer `ERRO`, não avancem. Copia a mensagem e passa-a a Fabio, para a enviar ao Claude.
 
-### Passo 7 — Avisa o grupo
+### Passo 14 — Avisa o grupo
 
-Diz a Tomas que o pull request está junto e que já pode arrumar o computador (passo 17 da [página de Tomas](tomas.md)).
+Diz a Fabio que o pull request está junto e que já pode arrumar o computador (passo 20 da [página de Fabio](fabio.md)).
 
-A vez seguinte é tua: continua no passo 8.
+A vez seguinte é tua: continua no passo 15.
 
 ---
 
@@ -133,13 +257,13 @@ A vez seguinte é tua: continua no passo 8.
 
 Fecha a Fase 0 com a versão 0.1.0: sobe o número da versão, cria o registo de alterações e atualiza o README. Esta unidade vai para o `main`, e é o merge no `main` que publica o site pela primeira vez.
 
-### Passo 8 — Confirma que podes começar
+### Passo 15 — Confirma que podes começar
 
 Esta unidade assenta na anterior. O pull request **Publicação no GitHub Pages e README** (unidade 0.2) tem de estar junto ao `develop`.
 
 Abre https://github.com/Blive77/ADC-Site/pulls?q=is%3Apr+is%3Amerged e confirma que ele está na lista, com o símbolo roxo **Merged**. Se não estiver, espera: ainda não podes começar.
 
-### Passo 9 — Cria a issue da unidade 0.3
+### Passo 16 — Cria a issue da unidade 0.3
 
 A issue é o registo, no GitHub, do trabalho que vai ser feito. Um pull request fecha-a sozinho mais à frente.
 
@@ -178,7 +302,7 @@ Publicar a versão 0.1.0 do site.
 
 **f)** Repara no número que aparece a seguir ao título, por exemplo `#40`. Aponta-o: vais precisar dele mais à frente.
 
-### Passo 10 — Atualiza as duas pastas e cria o ramo
+### Passo 17 — Atualiza as duas pastas e cria o ramo
 
 No terminal, dentro da pasta `ADC-Site`:
 
@@ -214,7 +338,7 @@ git switch -c release/v0.1.0
   **Deves ver** `Deleted branch release/v0.1.0 (was ...)` e depois `Switched to a new branch 'release/v0.1.0'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch release/v0.1.0` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 11 — Copia e grava o commit
+### Passo 18 — Copia e grava o commit
 
 É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
@@ -242,7 +366,7 @@ git commit -m "chore(release): preparar a versão 0.1.0"
 **Deves ver** uma linha a terminar em `4 files changed, 27 insertions(+), 3 deletions(-)`.
 
 
-### Passo 12 — Confirma que ficou igual ao original
+### Passo 19 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 0.3
@@ -260,7 +384,7 @@ O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, q
 xxxxxxx chore(release): preparar a versão 0.1.0
 ```
 
-### Passo 13 — Experimenta o que gravaste
+### Passo 20 — Experimenta o que gravaste
 
 ```bash
 npm ci
@@ -269,7 +393,7 @@ npm run build
 
 **Deves ver**, no fim, `[SUCCESS] Generated static files in "build".`
 
-### Passo 14 — Envia o ramo para o GitHub
+### Passo 21 — Envia o ramo para o GitHub
 
 ```bash
 git push -u origin release/v0.1.0
@@ -279,7 +403,7 @@ O `push` envia o teu ramo e os teus commits para o repositório oficial no GitHu
 
 **Deves ver**, perto do fim: `* [new branch]      release/v0.1.0 -> release/v0.1.0`.
 
-### Passo 15 — Abre o pull request
+### Passo 22 — Abre o pull request
 
 O pull request é o pedido para juntar o teu ramo ao `main`. É nele que Fabio vai rever o teu trabalho.
 
@@ -324,9 +448,9 @@ Este pull request vai para o `main`. Depois do merge, o fluxo *Publicar o site* 
 
 **h)** Confirma o destino. Por baixo do título do pull request tem de estar escrito `... wants to merge 1 commit into main from release/v0.1.0`. Se disser `into develop`, **não avises ninguém ainda**: clica em **Edit**, à direita do título, clica em **base: develop**, escolhe `main`, confirma em **Change base** e clica em **Save**.
 
-### Passo 16 — Avisa Fabio
+### Passo 23 — Avisa Fabio
 
-Diz a Fabio que o pull request da release v0.1.0 está pronto para rever. A partir daqui é a vez de Fabio: [página de Fabio](fabio.md), passos 11 a 18.
+Diz a Fabio que o pull request da release v0.1.0 está pronto para rever. A partir daqui é a vez de Fabio: [página de Fabio](fabio.md), passos 21 a 28.
 
 ---
 
@@ -334,7 +458,7 @@ Diz a Fabio que o pull request da release v0.1.0 está pronto para rever. A part
 
 Com a release no `main`, falta marcá-la com uma tag e levar os commits dela de volta ao `develop`.
 
-### Passo 17 — Confirma que o main já tem a versão 0.1.0
+### Passo 24 — Confirma que o main já tem a versão 0.1.0
 
 Faz este passo quando Fabio te avisar que a release está no `main`.
 
@@ -346,7 +470,7 @@ Abre https://github.com/Blive77/ADC-Site/blob/main/package.json
 
 Se vires outra versão, **não publiques a release**. O pull request foi junto ao `develop` em vez do `main`. Avisa Fabio e corrijam assim: abre https://github.com/Blive77/ADC-Site/compare/main...develop?expand=1, cria um pull request com o título `Release v0.1.0`, Fabio aprova e junta, e só depois voltas a este passo.
 
-### Passo 18 — Publica a release v0.1.0 no GitHub
+### Passo 25 — Publica a release v0.1.0 no GitHub
 
 Publicar a release cria a **tag**, uma etiqueta que marca para sempre o commit desta versão.
 
@@ -385,7 +509,7 @@ O detalhe está no `CHANGELOG.md`.
 
 **Deves ver** a página da release, e a tag `v0.1.0` em https://github.com/Blive77/ADC-Site/tags. Na linha da tag aparece o commit `Merge pull request ... from .../release/v0.1.0`. Se aparecer outro commit, o **Target** ficou errado: avisa o grupo antes de continuar.
 
-### Passo 19 — Abre o pull request que leva a release para o develop
+### Passo 26 — Abre o pull request que leva a release para o develop
 
 A release está no `main`, mas o `develop` ainda não tem os commits dela (a versão nova e o registo de alterações). Este pull request leva-os para lá, para os dois ramos ficarem alinhados.
 
@@ -418,11 +542,11 @@ Closes #N
 
 **f)** Clica em **Create pull request**.
 
-### Passo 20 — Avisa Fabio
+### Passo 27 — Avisa Fabio
 
-Diz a Fabio que o pull request que leva a release v0.1.0 para o `develop` está aberto. A partir daqui é a vez de Fabio: [página de Fabio](fabio.md), passos 19 a 22.
+Diz a Fabio que o pull request que leva a release v0.1.0 para o `develop` está aberto. A partir daqui é a vez de Fabio: [página de Fabio](fabio.md), passos 29 a 32.
 
-### Passo 21 — Quando Fabio disser que juntou, arruma o teu computador
+### Passo 28 — Quando Fabio disser que juntou, arruma o teu computador
 
 ```bash
 git switch develop
@@ -436,7 +560,7 @@ git branch -d release/v0.1.0
 | `git pull` | Traz do GitHub o `develop` já com o teu trabalho junto |
 | `git branch -d release/v0.1.0` | Apaga o ramo do teu computador. Já não é preciso: os commits estão no `develop` |
 
-### Passo 22 — Fecha a milestone da fase
+### Passo 29 — Fecha a milestone da fase
 
 Faz este passo depois de Fabio juntar o último pull request. Nessa altura a issue da release já está fechada, e a milestone fica com todas as issues fechadas.
 

@@ -28,8 +28,8 @@
             "package.json"
           ],
           "apagar": [],
-          "tree_antes": "bc79e1f880022832be641d332d87473cb63c16aa",
-          "tree_depois": "649f25cc7490e304a58163a35c9285436b40288d"
+          "tree_antes": "2b0df8e44d0b95093d67b419441b07ac9b9e8a91",
+          "tree_depois": "c0a5ab2ad30a4274a489b2c6e277c4b21be18ecc"
         }
       ],
       "ficheiros_finais": {
@@ -42,9 +42,9 @@
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "README.md": "988d7793d49e2e30bcb6aafc12a4f947c45f36d3",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
         "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
         "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
@@ -90,8 +90,8 @@
             "src/pages/index.module.css"
           ],
           "apagar": [],
-          "tree_antes": "649f25cc7490e304a58163a35c9285436b40288d",
-          "tree_depois": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd"
+          "tree_antes": "c0a5ab2ad30a4274a489b2c6e277c4b21be18ecc",
+          "tree_depois": "9bb8722e558dc5ab1a59b4b3cd687f6ee14c89de"
         }
       ],
       "ficheiros_finais": {
@@ -104,9 +104,9 @@
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "README.md": "988d7793d49e2e30bcb6aafc12a4f947c45f36d3",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "f00f5ce9ff33383fcde5c766d18c32eb967b9fcb",
         "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
         "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
@@ -153,8 +153,8 @@
             "src/pages/sobre.md"
           ],
           "apagar": [],
-          "tree_antes": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd",
-          "tree_depois": "c1eba617edcd63e5d9e1957e8ce0cdb845031718"
+          "tree_antes": "9bb8722e558dc5ab1a59b4b3cd687f6ee14c89de",
+          "tree_depois": "7005324bfc5ea0e4632dd0a469d78f3a6966cd42"
         }
       ],
       "ficheiros_finais": {
@@ -167,11 +167,11 @@
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CHANGELOG.md": "282986c13fc01f488f96ec071c3e213b7341a496",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "18bc94b88e40d3d8b33a35c6ee6906e5460784c0",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "README.md": "988d7793d49e2e30bcb6aafc12a4f947c45f36d3",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
         "blog/2026-12-20-campanha-de-natal.md": "c5d469ce70f1e88f69d9cbc4610061943d6d51b8",
         "blog/2026-12-20-cinco-erros.md": "8931fdec442a36708a6c1983b472e7d2a91874a5",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "b74faae38fc08317da2c7aaab330782422be2ef8",
         "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
         "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
@@ -197,7 +197,7 @@
         "src/pages/calculadora.mdx": "769ddc5bf934fa116a12ecb226ec28f91e206116",
         "src/pages/index.js": "81c2454e01db948320bb1e1dd1c738c93d33c63d",
         "src/pages/index.module.css": "b2b9e3e592f38add2e191e4af185f242a73593de",
-        "src/pages/sobre.md": "b816e97d820462c1e7f12f032b19c833d3c27266",
+        "src/pages/sobre.md": "89d73bb11bf01257df4cb52dd145909b8f50de9b",
         "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
         "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
         "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"
@@ -218,8 +218,8 @@
             "package.json"
           ],
           "apagar": [],
-          "tree_antes": "c1eba617edcd63e5d9e1957e8ce0cdb845031718",
-          "tree_depois": "a5363f1a0b80b3e406b2782d959a398885477eef"
+          "tree_antes": "7005324bfc5ea0e4632dd0a469d78f3a6966cd42",
+          "tree_depois": "fd7f30d50cefade59015e59f8338d17d301f06eb"
         }
       ],
       "ficheiros_finais": {
@@ -232,11 +232,11 @@
         ".gitignore": "b2d6de30624f651a6c584d4faefafceac6302be1",
         "CHANGELOG.md": "debabd0af327807c9938e93bc19a83514009e726",
         "CONTRIBUTING.md": "2535097ef77f543d2958b8d65a0e27185639a6d7",
-        "README.md": "b374e6ecb2636376967960392ebd505ad8d0429c",
-        "blog/2026-12-20-bem-vindos.md": "fa72faedad89e591e34adce2fa1a18485635c4df",
+        "README.md": "5c8117922cf2e1e7da0cfad6779361601595c707",
+        "blog/2026-12-20-bem-vindos.md": "08bf530b8b51e7853d4186f4da628f0c8124e712",
         "blog/2026-12-20-campanha-de-natal.md": "c5d469ce70f1e88f69d9cbc4610061943d6d51b8",
         "blog/2026-12-20-cinco-erros.md": "8931fdec442a36708a6c1983b472e7d2a91874a5",
-        "blog/authors.yml": "38be8adb1f7a80c54a97164b55fadeb737c9c142",
+        "blog/authors.yml": "7af788a8cc227e7ac42d1330e8b0eee8d4d36b65",
         "blog/tags.yml": "b74faae38fc08317da2c7aaab330782422be2ef8",
         "docs/a-nossa-aplicacao.md": "06716de696ba79ede92a4f0607253b089d6c7aef",
         "docs/ciclo-de-vida.md": "b1040e6fe525832a3ea1ba8adf4c1bbf10f9d3ea",
@@ -262,7 +262,7 @@
         "src/pages/calculadora.mdx": "769ddc5bf934fa116a12ecb226ec28f91e206116",
         "src/pages/index.js": "81c2454e01db948320bb1e1dd1c738c93d33c63d",
         "src/pages/index.module.css": "b2b9e3e592f38add2e191e4af185f242a73593de",
-        "src/pages/sobre.md": "b816e97d820462c1e7f12f032b19c833d3c27266",
+        "src/pages/sobre.md": "89d73bb11bf01257df4cb52dd145909b8f50de9b",
         "static/.nojekyll": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
         "static/img/favicon.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327",
         "static/img/logo.svg": "6dd5aeac8257217a2ac9750115369e3a6d7af327"

@@ -74,5 +74,4 @@ A forma de trabalhar (ramos, commits, pull requests e releases) está em [CONTRI
 | Nome | GitHub |
 |---|---|
 | Fabio | [blive77](https://github.com/blive77) |
-| Tomas | [GLKIIRA](https://github.com/GLKIIRA) |
 | Ricardo | [CabritaXgamer](https://github.com/CabritaXgamer) |

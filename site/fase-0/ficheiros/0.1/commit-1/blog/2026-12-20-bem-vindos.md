@@ -1,7 +1,7 @@
 ---
 slug: bem-vindos
 title: Bem-vindos
-authors: [fabio, tomas, ricardo]
+authors: [fabio, ricardo]
 tags: [novidades]
 ---
 
