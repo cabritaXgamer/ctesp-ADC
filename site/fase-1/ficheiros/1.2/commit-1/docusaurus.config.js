@@ -116,6 +116,7 @@ const config = {
           },
           {to: '/calculadora', label: 'Calculadora', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/sobre', label: 'Sobre nós', position: 'right'},
           {
             href: repositorio,
             label: 'GitHub',
@@ -151,8 +152,16 @@ const config = {
                 to: '/blog',
               },
               {
+                label: 'Sobre nós',
+                to: '/sobre',
+              },
+              {
                 label: 'Código do site',
                 href: repositorio,
+              },
+              {
+                label: 'A aplicação no GitHub',
+                href: 'https://github.com/Blive77/ADC-TrabGrupo',
               },
             ],
           },

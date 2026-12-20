@@ -12,7 +12,7 @@ A Fase 1 escreve o conteúdo do site e termina com a versão de entrega, a `v1.0
 - a **calculadora de métricas**;
 - dois artigos novos no **blog** e a página **Sobre nós**.
 
-São quatro unidades: três de conteúdo e a release. O método é o mesmo da Fase 0.
+São três unidades: duas de conteúdo e a release. O método é o mesmo da Fase 0.
 
 **Antes de cada experiência:** a unidade 1.1 acrescenta uma dependência (os diagramas Mermaid). Por isso, nos passos de experimentar, corre sempre `npm ci` antes de `npm start`.
 
