@@ -217,9 +217,9 @@ git switch -c feature/1.3-blog-e-sobre-nos
   **Deves ver** `Deleted branch feature/1.3-blog-e-sobre-nos (was ...)` e depois `Switched to a new branch 'feature/1.3-blog-e-sobre-nos'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch feature/1.3-blog-e-sobre-nos` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 11 — Copia e grava os 3 commits
+### Passo 11 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -227,74 +227,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 1.3 1
 ```
 
-**Deves ver** `Copiados 2 ficheiros`: `blog/2026-12-20-cinco-erros.md`, `blog/tags.yml`.
+**Deves ver** `Copiados 5 ficheiros`: `blog/2026-12-20-campanha-de-natal.md`, `blog/2026-12-20-cinco-erros.md`, `blog/tags.yml`, `docusaurus.config.js`, `src/pages/sobre.md`.
 
 ```bash
 git add -A
-git commit -m "docs: acrescentar as etiquetas do blog e o artigo dos cinco erros"
+git commit -m "docs: escrever dois artigos no blog e a página Sobre nós"
 ```
 
-**Deves ver** uma linha a terminar em `2 files changed, 56 insertions(+)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.3 2
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `blog/2026-12-20-campanha-de-natal.md`.
-
-```bash
-git add -A
-git commit -m "docs: escrever o estudo de caso da campanha de Natal"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 78 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.3 3
-```
-
-**Deves ver** `Copiados 2 ficheiros`: `docusaurus.config.js`, `src/pages/sobre.md`.
-
-```bash
-git add -A
-git commit -m "feat: acrescentar a página Sobre nós"
-```
-
-**Deves ver** uma linha a terminar em `2 files changed, 41 insertions(+)`.
+**Deves ver** uma linha a terminar em `5 files changed, 175 insertions(+)`.
 
 
 ### Passo 12 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 1.3
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 1.3` | `Tudo certo: o ramo 'feature/1.3-blog-e-sobre-nos' está igual ao original no fim da unidade 1.3.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx feat: acrescentar a página Sobre nós
-xxxxxxx docs: escrever o estudo de caso da campanha de Natal
-xxxxxxx docs: acrescentar as etiquetas do blog e o artigo dos cinco erros
+xxxxxxx docs: escrever dois artigos no blog e a página Sobre nós
 ```
 
 ### Passo 13 — Experimenta o que gravaste
@@ -473,9 +439,9 @@ git switch -c release/v1.0.0
   **Deves ver** `Deleted branch release/v1.0.0 (was ...)` e depois `Switched to a new branch 'release/v1.0.0'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch release/v1.0.0` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 21 — Copia e grava os 3 commits
+### Passo 21 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -483,74 +449,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 1.4 1
 ```
 
-**Deves ver** `Copiados 2 ficheiros`: `package-lock.json`, `package.json`.
+**Deves ver** `Copiados 4 ficheiros`: `CHANGELOG.md`, `README.md`, `package-lock.json`, `package.json`.
 
 ```bash
 git add -A
-git commit -m "chore(release): passar a versão para 1.0.0"
+git commit -m "chore(release): preparar a versão 1.0.0"
 ```
 
-**Deves ver** uma linha a terminar em `2 files changed, 3 insertions(+), 3 deletions(-)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.4 2
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `CHANGELOG.md`.
-
-```bash
-git add -A
-git commit -m "docs(release): registar as alterações da versão 1.0.0"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 18 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.4 3
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `README.md`.
-
-```bash
-git add -A
-git commit -m "docs(release): atualizar o README para a versão 1.0.0"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 7 insertions(+), 4 deletions(-)`.
+**Deves ver** uma linha a terminar em `4 files changed, 28 insertions(+), 7 deletions(-)`.
 
 
 ### Passo 22 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 1.4
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 1.4` | `Tudo certo: o ramo 'release/v1.0.0' está igual ao original no fim da unidade 1.4.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx docs(release): atualizar o README para a versão 1.0.0
-xxxxxxx docs(release): registar as alterações da versão 1.0.0
-xxxxxxx chore(release): passar a versão para 1.0.0
+xxxxxxx chore(release): preparar a versão 1.0.0
 ```
 
 ### Passo 23 — Experimenta o que gravaste
@@ -615,7 +547,7 @@ Este pull request vai para o `main`. Depois do merge, o fluxo *Publicar o site* 
 
 **g)** No fundo da página aparecem as verificações automáticas (*Verificar o site / Construir o site*). Espera um ou dois minutos até ficarem com um visto verde.
 
-**h)** Confirma o destino. Por baixo do título do pull request tem de estar escrito `... wants to merge 3 commits into main from release/v1.0.0`. Se disser `into develop`, **não avises ninguém ainda**: clica em **Edit**, à direita do título, clica em **base: develop**, escolhe `main`, confirma em **Change base** e clica em **Save**.
+**h)** Confirma o destino. Por baixo do título do pull request tem de estar escrito `... wants to merge 1 commit into main from release/v1.0.0`. Se disser `into develop`, **não avises ninguém ainda**: clica em **Edit**, à direita do título, clica em **base: develop**, escolhe `main`, confirma em **Change base** e clica em **Save**.
 
 ### Passo 26 — Avisa Fabio
 
@@ -749,9 +681,9 @@ Os commits ficam em teu nome, por isso convém saberes explicar o que está nele
 
 ### Unidade 1.3 — Blog e página Sobre nós
 
-- **Commit 1.** **`blog/tags.yml`** passa a ter cinco etiquetas. Cada uma tem um nome (`label`), um endereço (`permalink`) e uma descrição. O Docusaurus cria uma página por etiqueta com os artigos que a usam. **`blog/2026-12-20-cinco-erros.md`** é um artigo: o nome do ficheiro começa pela data, e o cabeçalho tem o `slug` (o endereço), o título, os autores (definidos em `blog/authors.yml`) e as etiquetas. O `{/* truncate */}` marca até onde vai o resumo que aparece na lista do blog.
-- **Commit 2.** **`blog/2026-12-20-campanha-de-natal.md`** tem dois diagramas Mermaid: `pie` desenha um gráfico circular e `gantt` um calendário com barras. O título leva aspas no cabeçalho porque tem dois pontos (`Estudo de caso: ...`), que no formato YAML teriam outro significado.
-- **Commit 3.** **`src/pages/sobre.md`** é uma página em Markdown simples, fora do guia: fica no endereço `/sobre` por estar em `src/pages`. O `docusaurus.config.js` acrescenta a ligação no menu do topo (à direita, `position: 'right'`) e duas no rodapé.
+- **`blog/tags.yml`** passa a ter cinco etiquetas. Cada uma tem um nome (`label`), um endereço (`permalink`) e uma descrição. O Docusaurus cria uma página por etiqueta com os artigos que a usam. **`blog/2026-12-20-cinco-erros.md`** é um artigo: o nome do ficheiro começa pela data, e o cabeçalho tem o `slug` (o endereço), o título, os autores (definidos em `blog/authors.yml`) e as etiquetas. O `{/* truncate */}` marca até onde vai o resumo que aparece na lista do blog.
+- **`blog/2026-12-20-campanha-de-natal.md`** tem dois diagramas Mermaid: `pie` desenha um gráfico circular e `gantt` um calendário com barras. O título leva aspas no cabeçalho porque tem dois pontos (`Estudo de caso: ...`), que no formato YAML teriam outro significado.
+- **`src/pages/sobre.md`** é uma página em Markdown simples, fora do guia: fica no endereço `/sobre` por estar em `src/pages`. O `docusaurus.config.js` acrescenta a ligação no menu do topo (à direita, `position: 'right'`) e duas no rodapé.
 
 ### Unidade 1.4 — Release v1.0.0
 

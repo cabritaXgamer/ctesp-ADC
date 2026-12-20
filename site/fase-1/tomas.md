@@ -217,9 +217,9 @@ git switch -c feature/1.2-pagina-inicial-e-calculadora
   **Deves ver** `Deleted branch feature/1.2-pagina-inicial-e-calculadora (was ...)` e depois `Switched to a new branch 'feature/1.2-pagina-inicial-e-calculadora'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch feature/1.2-pagina-inicial-e-calculadora` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 11 — Copia e grava os 3 commits
+### Passo 11 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -227,74 +227,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 1.2 1
 ```
 
-**Deves ver** `Copiados 4 ficheiros`: `src/components/Etapas/index.js`, `src/components/Etapas/styles.module.css`, `src/pages/index.js`, `src/pages/index.module.css`.
+**Deves ver** `Copiados 9 ficheiros`: `docs/executar-e-medir/metricas.md`, `docusaurus.config.js`, `src/components/Calculadora/index.js`, `src/components/Calculadora/styles.module.css`, `src/components/Etapas/index.js`, `src/components/Etapas/styles.module.css`, `src/pages/calculadora.mdx`, `src/pages/index.js`, `src/pages/index.module.css`.
 
 ```bash
 git add -A
-git commit -m "feat: mostrar na página inicial as etapas de uma campanha e a aplicação"
+git commit -m "feat: completar a página inicial e criar a calculadora de métricas"
 ```
 
-**Deves ver** uma linha a terminar em `4 files changed, 141 insertions(+)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.2 2
-```
-
-**Deves ver** `Copiados 3 ficheiros`: `src/components/Calculadora/index.js`, `src/components/Calculadora/styles.module.css`, `src/pages/calculadora.mdx`.
-
-```bash
-git add -A
-git commit -m "feat: acrescentar a calculadora de métricas"
-```
-
-**Deves ver** uma linha a terminar em `3 files changed, 186 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.2 3
-```
-
-**Deves ver** `Copiados 4 ficheiros`: `docs/executar-e-medir/metricas.md`, `docusaurus.config.js`, `src/pages/index.js`, `src/pages/index.module.css`.
-
-```bash
-git add -A
-git commit -m "feat: ligar a calculadora no menu, no rodapé, na página inicial e nas métricas"
-```
-
-**Deves ver** uma linha a terminar em `4 files changed, 30 insertions(+)`.
+**Deves ver** uma linha a terminar em `9 files changed, 357 insertions(+)`.
 
 
 ### Passo 12 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 1.2
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 1.2` | `Tudo certo: o ramo 'feature/1.2-pagina-inicial-e-calculadora' está igual ao original no fim da unidade 1.2.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx feat: ligar a calculadora no menu, no rodapé, na página inicial e nas métricas
-xxxxxxx feat: acrescentar a calculadora de métricas
-xxxxxxx feat: mostrar na página inicial as etapas de uma campanha e a aplicação
+xxxxxxx feat: completar a página inicial e criar a calculadora de métricas
 ```
 
 ### Passo 13 — Experimenta o que gravaste
@@ -393,8 +359,8 @@ Os commits ficam em teu nome, por isso convém saberes explicar o que está nele
 
 ### Unidade 1.2 — Página inicial e calculadora de métricas
 
-- **Commit 1.** **`src/components/Etapas/index.js`** é um componente React: uma função que devolve o HTML (em JSX) dos três cartões. Os dados de cada cartão (título, texto, ligação e ícone) estão na lista `ETAPAS`, e o `ETAPAS.map(...)` cria um cartão por cada elemento. Os ícones são desenhados em SVG. **`styles.module.css`** é um módulo CSS: as classes ficam só para este componente, sem colidir com as do resto do site. Usa variáveis do Infima, como `--ifm-color-primary`, para as cores mudarem no modo escuro.
+- **`src/components/Etapas/index.js`** é um componente React: uma função que devolve o HTML (em JSX) dos três cartões. Os dados de cada cartão (título, texto, ligação e ícone) estão na lista `ETAPAS`, e o `ETAPAS.map(...)` cria um cartão por cada elemento. Os ícones são desenhados em SVG. **`styles.module.css`** é um módulo CSS: as classes ficam só para este componente, sem colidir com as do resto do site. Usa variáveis do Infima, como `--ifm-color-primary`, para as cores mudarem no modo escuro.
 - **`src/pages/index.js`** passa a mostrar o componente `Etapas` e uma faixa nova, `Aplicacao`, que liga à página do guia sobre a aplicação do TP2.
-- **Commit 2.** **`src/components/Calculadora/index.js`** guarda os valores escritos com `useState`, o "estado" do React: sempre que um valor muda, o componente volta a desenhar-se com as métricas recalculadas. A função `calcular` faz as contas das fórmulas da página Métricas e devolve `null` quando uma conta divide por zero, para mostrar `—`. `Intl.NumberFormat('pt-PT')` escreve os números à portuguesa (`3,85 €`).
+- **`src/components/Calculadora/index.js`** guarda os valores escritos com `useState`, o "estado" do React: sempre que um valor muda, o componente volta a desenhar-se com as métricas recalculadas. A função `calcular` faz as contas das fórmulas da página Métricas e devolve `null` quando uma conta divide por zero, para mostrar `—`. `Intl.NumberFormat('pt-PT')` escreve os números à portuguesa (`3,85 €`).
 - **`src/pages/calculadora.mdx`** é uma página MDX: Markdown que pode importar e usar componentes React. Fica no endereço `/calculadora` por estar em `src/pages`.
-- **Commit 3** liga a calculadora: um item no menu do topo e dois no rodapé (no `docusaurus.config.js`), um botão na página inicial e uma caixa `:::tip` na página Métricas.
+- **As ligações para a calculadora:** um item no menu do topo e dois no rodapé (no `docusaurus.config.js`), um botão na página inicial e uma caixa `:::tip` na página Métricas.

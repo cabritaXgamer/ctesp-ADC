@@ -214,9 +214,9 @@ git switch -c release/v0.1.0
   **Deves ver** `Deleted branch release/v0.1.0 (was ...)` e depois `Switched to a new branch 'release/v0.1.0'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch release/v0.1.0` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 11 — Copia e grava os 3 commits
+### Passo 11 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -224,74 +224,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 0.3 1
 ```
 
-**Deves ver** `Copiados 2 ficheiros`: `package-lock.json`, `package.json`.
+**Deves ver** `Copiados 4 ficheiros`: `CHANGELOG.md`, `README.md`, `package-lock.json`, `package.json`.
 
 ```bash
 git add -A
-git commit -m "chore(release): passar a versão para 0.1.0"
+git commit -m "chore(release): preparar a versão 0.1.0"
 ```
 
-**Deves ver** uma linha a terminar em `2 files changed, 3 insertions(+), 3 deletions(-)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.3 2
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `CHANGELOG.md`.
-
-```bash
-git add -A
-git commit -m "docs(release): registar as alterações da versão 0.1.0"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 16 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.3 3
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `README.md`.
-
-```bash
-git add -A
-git commit -m "docs(release): atualizar o README para a versão 0.1.0"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 8 insertions(+)`.
+**Deves ver** uma linha a terminar em `4 files changed, 27 insertions(+), 3 deletions(-)`.
 
 
 ### Passo 12 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 0.3
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 0.3` | `Tudo certo: o ramo 'release/v0.1.0' está igual ao original no fim da unidade 0.3.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx docs(release): atualizar o README para a versão 0.1.0
-xxxxxxx docs(release): registar as alterações da versão 0.1.0
-xxxxxxx chore(release): passar a versão para 0.1.0
+xxxxxxx chore(release): preparar a versão 0.1.0
 ```
 
 ### Passo 13 — Experimenta o que gravaste
@@ -356,7 +322,7 @@ Este pull request vai para o `main`. Depois do merge, o fluxo *Publicar o site* 
 
 **g)** No fundo da página aparecem as verificações automáticas (*Verificar o site / Construir o site*). Espera um ou dois minutos até ficarem com um visto verde.
 
-**h)** Confirma o destino. Por baixo do título do pull request tem de estar escrito `... wants to merge 3 commits into main from release/v0.1.0`. Se disser `into develop`, **não avises ninguém ainda**: clica em **Edit**, à direita do título, clica em **base: develop**, escolhe `main`, confirma em **Change base** e clica em **Save**.
+**h)** Confirma o destino. Por baixo do título do pull request tem de estar escrito `... wants to merge 1 commit into main from release/v0.1.0`. Se disser `into develop`, **não avises ninguém ainda**: clica em **Edit**, à direita do título, clica em **base: develop**, escolhe `main`, confirma em **Change base** e clica em **Save**.
 
 ### Passo 16 — Avisa Fabio
 

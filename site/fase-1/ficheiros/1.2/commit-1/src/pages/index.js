@@ -20,6 +20,9 @@ function Cabecalho() {
           <Link className="button button--secondary button--lg" to="/guia/intro">
             Começar o guia
           </Link>
+          <Link className={clsx('button button--outline button--lg', styles.botaoClaro)} to="/calculadora">
+            Calculadora de métricas
+          </Link>
         </div>
       </div>
     </header>

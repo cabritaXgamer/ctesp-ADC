@@ -1,43 +1,50 @@
 // @ts-check
-// `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
+// Configuração do site. Documentação de todas as opções:
+// https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+/** Endereço do repositório no GitHub, usado nas ligações "Editar esta página". */
+const repositorio = 'https://github.com/Blive77/ADC-Site';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
-  favicon: 'img/favicon.ico',
+  title: 'Gestão de Campanhas',
+  tagline: 'Planear, lançar e medir campanhas de marketing, passo a passo',
+  favicon: 'img/favicon.svg',
 
-  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
-    v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    v4: true,
   },
 
-  // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  // Endereço público do site, no GitHub Pages: https://blive77.github.io/ADC-Site/
+  url: 'https://blive77.github.io',
+  baseUrl: '/ADC-Site/',
+  trailingSlash: false,
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  // Dono e nome do repositório, usados na publicação no GitHub Pages.
+  organizationName: 'Blive77',
+  projectName: 'ADC-Site',
 
+  // Uma ligação partida faz falhar a construção do site, para nunca chegar ao ar.
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
+  // O site está todo em português de Portugal.
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'pt-PT',
+    locales: ['pt-PT'],
+    localeConfigs: {
+      'pt-PT': {
+        label: 'Português',
+        htmlLang: 'pt-PT',
+      },
+    },
   },
 
   presets: [
@@ -46,29 +53,31 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
+          routeBasePath: 'guia',
           sidebarPath: './sidebars.js',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: `${repositorio}/edit/develop/`,
+          showLastUpdateTime: true,
         },
         blog: {
           showReadingTime: true,
+          blogTitle: 'Blog',
+          blogDescription: 'Artigos sobre gestão de campanhas de marketing',
+          blogSidebarTitle: 'Artigos recentes',
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-          // Useful options to enforce blogging best practices
+          editUrl: `${repositorio}/edit/develop/`,
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
           customCss: './src/css/custom.css',
+        },
+        sitemap: {
+          changefreq: 'weekly',
+          priority: 0.5,
         },
       }),
     ],
@@ -77,27 +86,34 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      metadata: [
+        {name: 'keywords', content: 'marketing, campanhas, publicidade, budget, criativos, métricas'},
+        {name: 'description', content: 'Guia prático de gestão de campanhas de marketing.'},
+      ],
       colorMode: {
         respectPrefersColorScheme: true,
       },
+      docs: {
+        sidebar: {
+          hideable: true,
+        },
+      },
       navbar: {
-        title: 'My Site',
+        title: 'Gestão de Campanhas',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Logótipo do site Gestão de Campanhas',
           src: 'img/logo.svg',
         },
         items: [
           {
             type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+            sidebarId: 'guia',
             position: 'left',
-            label: 'Tutorial',
+            label: 'Guia',
           },
           {to: '/blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: repositorio,
             label: 'GitHub',
             position: 'right',
           },
@@ -107,46 +123,29 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Guia',
             items: [
               {
-                label: 'Tutorial',
-                to: '/docs/intro',
+                label: 'Começar',
+                to: '/guia/intro',
               },
             ],
           },
           {
-            title: 'Community',
-            items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'More',
+            title: 'Mais',
             items: [
               {
                 label: 'Blog',
                 to: '/blog',
               },
               {
-                label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
+                label: 'Código do site',
+                href: repositorio,
               },
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Trabalho de Grupo UAlg — Ambientes de Desenvolvimento Colaborativo. Feito com Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,

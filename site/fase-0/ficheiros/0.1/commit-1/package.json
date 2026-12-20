@@ -1,5 +1,5 @@
 {
-  "name": "site",
+  "name": "adc-site",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -41,5 +41,6 @@
   },
   "engines": {
     "node": ">=20.0"
-  }
+  },
+  "description": "Site sobre gestão de campanhas de marketing (TP3 de Ambientes de Desenvolvimento Colaborativo)"
 }

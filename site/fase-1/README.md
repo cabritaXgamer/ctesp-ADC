@@ -47,21 +47,13 @@ Os ficheiros de cada commit estão na pasta [`ficheiros`](ficheiros/), uma subpa
 ```text
 ctesp-ADC/site/fase-1/ficheiros/
   1.1/    Guia da gestão de campanhas
-    commit-1/    docs: escrever a introdução, o que é uma campanha e o ciclo de vida
-    commit-2/    docs: escrever a parte Planear do guia: objetivos, público, canais e budget
-    commit-3/    docs: escrever criativos, métricas e o glossário
+    commit-1/    docs: escrever o guia da gestão de campanhas
   1.2/    Página inicial e calculadora de métricas
-    commit-1/    feat: mostrar na página inicial as etapas de uma campanha e a aplicação
-    commit-2/    feat: acrescentar a calculadora de métricas
-    commit-3/    feat: ligar a calculadora no menu, no rodapé, na página inicial e nas métricas
+    commit-1/    feat: completar a página inicial e criar a calculadora de métricas
   1.3/    Blog e página Sobre nós
-    commit-1/    docs: acrescentar as etiquetas do blog e o artigo dos cinco erros
-    commit-2/    docs: escrever o estudo de caso da campanha de Natal
-    commit-3/    feat: acrescentar a página Sobre nós
+    commit-1/    docs: escrever dois artigos no blog e a página Sobre nós
   1.4/    Release v1.0.0
-    commit-1/    chore(release): passar a versão para 1.0.0
-    commit-2/    docs(release): registar as alterações da versão 1.0.0
-    commit-3/    docs(release): atualizar o README para a versão 1.0.0
+    commit-1/    chore(release): preparar a versão 1.0.0
 ```
 
 O comando `python ../ctesp-ADC/site/copiar.py` copia uma dessas pastas para dentro do repositório oficial. Copiar a pasta à mão, com o Explorador de Ficheiros, dá o mesmo resultado.

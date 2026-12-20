@@ -335,14 +335,16 @@ def passo_commits(u: dict, config: dict) -> tuple[str, str]:
     copiar = f"python ../{trabalho}/copiar.py"
     n = len(u["commits"])
     linhas = [
-        f"São {plural(n, 'commit', 'commits')}. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.\n\n"
-        "| Comando | O que faz |\n|---|---|\n"
+        ("É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.\n\n" if n == 1 else
+           f"São {n} commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.\n\n")
+        + "| Comando | O que faz |\n|---|---|\n"
         f"| `{copiar} {u['id']} 1` | Copia para esta pasta os ficheiros do commit 1 da unidade {u['id']}. "
         f"Eles estão na pasta `{trabalho}/fase-{u['fase']}/ficheiros/{u['id']}/commit-1`. "
         "Antes de copiar, confirma que estás no ramo certo e que não saltaste nenhum commit |\n"
         "| `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |\n"
         "| `git commit -m \"mensagem\"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |\n\n"
-        "Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, "
+        + ("" if n == 1 else "Faz um commit de cada vez, pela ordem em que estão aqui. ")
+        + "Se o primeiro comando responder com `ERRO`, "
         "para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.\n\n"
         "Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. "
         "São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.\n"
@@ -350,13 +352,14 @@ def passo_commits(u: dict, config: dict) -> tuple[str, str]:
     for i, c in enumerate(u["commits"], start=1):
         lista = ", ".join(f"`{f}`" for f in c["ficheiros"])
         linhas.append(
-            f"**Commit {i} de {n}**\n\n"
+            (f"**Commit {i} de {n}**\n\n" if n > 1 else "")
             + bloco(f"{copiar} {u['id']} {i}", "bash")
             + f"\n\n**Deves ver** `Copiados {plural(len(c['ficheiros']), 'ficheiro', 'ficheiros')}`: {lista}.\n\n"
             + bloco(f"git add -A\ngit commit -m \"{c['mensagem']}\"", "bash")
             + f"\n\n**Deves ver** uma linha a terminar em `{c['resumo']}`.\n"
         )
-    return (f"Copia e grava os {plural(n, 'commit', 'commits')}", "\n".join(linhas))
+    titulo = "Copia e grava o commit" if n == 1 else f"Copia e grava os {n} commits"
+    return (titulo, "\n".join(linhas))
 
 
 def passo_igual(u: dict, config: dict) -> tuple[str, str]:
@@ -370,9 +373,13 @@ def passo_igual(u: dict, config: dict) -> tuple[str, str]:
         + "\n\n| Comando | O que deves ver |\n|---|---|\n"
         f"| `{verificar} {u['id']}` | `Tudo certo: o ramo '{ramo}' está igual ao original no fim da unidade {u['id']}.` "
         "Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |\n"
-        f"| `git log --oneline -{n}` | Os teus {plural(n, 'commit', 'commits')}, do mais recente para o mais antigo |\n\n"
-        "A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, "
-        "que é a identificação que o Git lhe deu:\n\n" + bloco(mensagens, "text"),
+        + (f"| `git log --oneline -1` | O teu commit |\n\n"
+           "O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação "
+           "que o Git deu ao commit:\n\n" if n == 1 else
+           f"| `git log --oneline -{n}` | Os teus {n} commits, do mais recente para o mais antigo |\n\n"
+           "A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, "
+           "que é a identificação que o Git lhe deu:\n\n")
+        + bloco(mensagens, "text"),
     )
 
 

@@ -42,17 +42,11 @@ Os ficheiros de cada commit estão na pasta [`ficheiros`](ficheiros/), uma subpa
 ```text
 ctesp-ADC/site/fase-0/ficheiros/
   0.1/    Criar o site com o Docusaurus
-    commit-1/    chore: criar o site com o Docusaurus
-    commit-2/    chore: configurar o site em português e para o GitHub Pages
-    commit-3/    chore: retirar os exemplos do Docusaurus e pôr a marca do site
+    commit-1/    feat: criar o site com o Docusaurus e configurá-lo em português
   0.2/    Publicação no GitHub Pages e README
-    commit-1/    ci: publicar o site no GitHub Pages
-    commit-2/    ci: construir o site em cada pull request
-    commit-3/    docs: escrever o README, as regras de contribuição e os modelos
+    commit-1/    ci: publicar o site no GitHub Pages e documentar o repositório
   0.3/    Release v0.1.0
-    commit-1/    chore(release): passar a versão para 0.1.0
-    commit-2/    docs(release): registar as alterações da versão 0.1.0
-    commit-3/    docs(release): atualizar o README para a versão 0.1.0
+    commit-1/    chore(release): preparar a versão 0.1.0
 ```
 
 O comando `python ../ctesp-ADC/site/copiar.py` copia uma dessas pastas para dentro do repositório oficial. Copiar a pasta à mão, com o Explorador de Ficheiros, dá o mesmo resultado.

@@ -1,25 +1,24 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
-  page: true
+# Autores do blog. Cada artigo indica os seus autores pela chave (fabio, tomas, ricardo).
+fabio:
+  name: Fabio
+  title: Equipa do projeto
+  url: https://github.com/blive77
+  image_url: https://github.com/blive77.png
   socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
+    github: blive77
 
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
+tomas:
+  name: Tomas
+  title: Equipa do projeto
+  url: https://github.com/GLKIIRA
+  image_url: https://github.com/GLKIIRA.png
   socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+    github: GLKIIRA
+
+ricardo:
+  name: Ricardo
+  title: Equipa do projeto
+  url: https://github.com/CabritaXgamer
+  image_url: https://github.com/CabritaXgamer.png
+  socials:
+    github: CabritaXgamer

@@ -108,9 +108,9 @@ git switch -c feature/1.1-guia
   **Deves ver** `Deleted branch feature/1.1-guia (was ...)` e depois `Switched to a new branch 'feature/1.1-guia'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch feature/1.1-guia` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 4 — Copia e grava os 3 commits
+### Passo 4 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -118,74 +118,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 1.1 1
 ```
 
-**Deves ver** `Copiados 7 ficheiros`: `docs/a-nossa-aplicacao.md`, `docs/ciclo-de-vida.md`, `docs/intro.md`, `docs/o-que-e-uma-campanha.md`, `docusaurus.config.js`, `package-lock.json`, `package.json`.
+**Deves ver** `Copiados 15 ficheiros`: `docs/a-nossa-aplicacao.md`, `docs/ciclo-de-vida.md`, `docs/executar-e-medir/_category_.json`, `docs/executar-e-medir/criativos-e-aprovacao.md`, `docs/executar-e-medir/metricas.md`, `docs/glossario.md`, `docs/intro.md`, `docs/o-que-e-uma-campanha.md`, `docs/planear/_category_.json`, `docs/planear/budget.md`, `docs/planear/canais.md`, `docs/planear/objetivos-e-publico.md`, `docusaurus.config.js`, `package-lock.json`, `package.json`.
 
 ```bash
 git add -A
-git commit -m "docs: escrever a introdução, o que é uma campanha e o ciclo de vida"
+git commit -m "docs: escrever o guia da gestão de campanhas"
 ```
 
-**Deves ver** uma linha a terminar em `7 files changed, 728 insertions(+), 3 deletions(-)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.1 2
-```
-
-**Deves ver** `Copiados 4 ficheiros`: `docs/planear/_category_.json`, `docs/planear/budget.md`, `docs/planear/canais.md`, `docs/planear/objetivos-e-publico.md`.
-
-```bash
-git add -A
-git commit -m "docs: escrever a parte Planear do guia: objetivos, público, canais e budget"
-```
-
-**Deves ver** uma linha a terminar em `4 files changed, 180 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 1.1 3
-```
-
-**Deves ver** `Copiados 4 ficheiros`: `docs/executar-e-medir/_category_.json`, `docs/executar-e-medir/criativos-e-aprovacao.md`, `docs/executar-e-medir/metricas.md`, `docs/glossario.md`.
-
-```bash
-git add -A
-git commit -m "docs: escrever criativos, métricas e o glossário"
-```
-
-**Deves ver** uma linha a terminar em `4 files changed, 197 insertions(+)`.
+**Deves ver** uma linha a terminar em `15 files changed, 1105 insertions(+), 3 deletions(-)`.
 
 
 ### Passo 5 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 1.1
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 1.1` | `Tudo certo: o ramo 'feature/1.1-guia' está igual ao original no fim da unidade 1.1.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx docs: escrever criativos, métricas e o glossário
-xxxxxxx docs: escrever a parte Planear do guia: objetivos, público, canais e budget
-xxxxxxx docs: escrever a introdução, o que é uma campanha e o ciclo de vida
+xxxxxxx docs: escrever o guia da gestão de campanhas
 ```
 
 ### Passo 6 — Experimenta o que gravaste
@@ -450,7 +416,7 @@ Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, d
 
 Este é o único pull request da fase que não vai para o `develop`. Se for junto ao ramo errado, o `main` fica sem a versão e a tag fica no sítio errado.
 
-Por baixo do título do pull request tem de estar escrito `... wants to merge 3 commits into main from release/v1.0.0`.
+Por baixo do título do pull request tem de estar escrito `... wants to merge 1 commit into main from release/v1.0.0`.
 
 Se disser `into develop`, **não juntes**. Avisa Ricardo, que corrige o destino no botão **Edit**, à direita do título. Depois de corrigido, atualiza a página e confirma outra vez.
 
@@ -548,10 +514,10 @@ Os commits ficam em teu nome, por isso convém saberes explicar o que está nele
 
 ### Unidade 1.1 — Guia da gestão de campanhas
 
-- **Commit 1.** **`@docusaurus/theme-mermaid`** é o tema que desenha diagramas a partir de texto. No `docusaurus.config.js`, `markdown.mermaid: true` liga os blocos ` ```mermaid ` e `themes` carrega o tema; `themeConfig.mermaid` escolhe as cores dos diagramas no modo claro e no escuro. O `npm install` acrescentou a dependência ao `package.json` e ao `package-lock.json`.
+- **`@docusaurus/theme-mermaid`** é o tema que desenha diagramas a partir de texto. No `docusaurus.config.js`, `markdown.mermaid: true` liga os blocos ` ```mermaid ` e `themes` carrega o tema; `themeConfig.mermaid` escolhe as cores dos diagramas no modo claro e no escuro. O `npm install` acrescentou a dependência ao `package.json` e ao `package-lock.json`.
 - **`docs/ciclo-de-vida.md`** tem o diagrama: `flowchart TD` desenha um fluxograma de cima para baixo (*top-down*), `A([...])` é uma caixa arredondada, `B{...}` um losango de decisão e `-- Não -->` uma seta com texto.
 - **O cabeçalho de cada página** (entre as linhas `---`) tem o `title`, a `description` (usada pelos motores de busca) e o `sidebar_position`, a posição no menu.
 - **`docs/intro.md`** deixa de estar "em construção" e passa a explicar o guia, com uma citação (`>`) e uma caixa `:::tip`.
-- **Commit 2.** As pastas **`docs/planear`** e **`docs/executar-e-medir`** são categorias do menu. O **`_category_.json`** de cada uma dá-lhe o nome, a posição e uma página de índice gerada sozinha (`generated-index`).
+- As pastas **`docs/planear`** e **`docs/executar-e-medir`** são categorias do menu. O **`_category_.json`** de cada uma dá-lhe o nome, a posição e uma página de índice gerada sozinha (`generated-index`).
 - **`docs/planear/canais.md`** usa MDX: o `import` no topo traz os componentes `Tabs` e `TabItem` do Docusaurus, que mostram o texto em separadores. **`objetivos-e-publico.md`** usa `~~texto riscado~~` e uma secção `<details>` que abre e fecha. **`budget.md`** usa tabelas com números alinhados à direita (`--:`) e caixas `:::caution` e `:::danger`.
-- **Commit 3.** **`criativos-e-aprovacao.md`** tem uma lista de tarefas (`- [x]`). **`metricas.md`** tem blocos de código com título e linhas destacadas (` ```js title="..." {6,7} `), uma nota de rodapé (`[^1]`) e `toc_max_heading_level: 3` no cabeçalho, para o índice da direita mostrar também os títulos `###`. **`glossario.md`** liga a outras páginas, algumas diretamente a uma secção (`metricas.md#ctr`). Como o site tem `onBrokenAnchors: 'throw'`, uma ligação para uma secção que não existe faz a construção falhar.
+- **`criativos-e-aprovacao.md`** tem uma lista de tarefas (`- [x]`). **`metricas.md`** tem blocos de código com título e linhas destacadas (` ```js title="..." {6,7} `), uma nota de rodapé (`[^1]`) e `toc_max_heading_level: 3` no cabeçalho, para o índice da direita mostrar também os títulos `###`. **`glossario.md`** liga a outras páginas, algumas diretamente a uma secção (`metricas.md#ctr`). Como o site tem `onBrokenAnchors: 'throw'`, uma ligação para uma secção que não existe faz a construção falhar.

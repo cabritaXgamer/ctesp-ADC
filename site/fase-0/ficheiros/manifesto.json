@@ -9,112 +9,28 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "chore: criar o site com o Docusaurus",
-          "ficheiros": [
-            ".gitignore",
-            "README.md",
-            "blog/2019-05-28-first-blog-post.mdx",
-            "blog/2019-05-29-long-blog-post.mdx",
-            "blog/2021-08-01-mdx-blog-post.mdx",
-            "blog/2021-08-26-welcome/docusaurus-plushie-banner.jpeg",
-            "blog/2021-08-26-welcome/index.mdx",
-            "blog/authors.yml",
-            "blog/tags.yml",
-            "docs/intro.mdx",
-            "docs/tutorial-basics/_category_.json",
-            "docs/tutorial-basics/congratulations.mdx",
-            "docs/tutorial-basics/create-a-blog-post.mdx",
-            "docs/tutorial-basics/create-a-document.mdx",
-            "docs/tutorial-basics/create-a-page.mdx",
-            "docs/tutorial-basics/deploy-your-site.mdx",
-            "docs/tutorial-basics/markdown-features.mdx",
-            "docs/tutorial-extras/_category_.json",
-            "docs/tutorial-extras/img/docsVersionDropdown.png",
-            "docs/tutorial-extras/img/localeDropdown.png",
-            "docs/tutorial-extras/manage-docs-versions.mdx",
-            "docs/tutorial-extras/translate-your-site.mdx",
-            "docusaurus.config.js",
-            "package-lock.json",
-            "package.json",
-            "sidebars.js",
-            "src/components/HomepageFeatures/index.js",
-            "src/components/HomepageFeatures/styles.module.css",
-            "src/css/custom.css",
-            "src/pages/index.js",
-            "src/pages/index.module.css",
-            "src/pages/markdown-page.mdx",
-            "static/.nojekyll",
-            "static/img/docusaurus-social-card.jpg",
-            "static/img/docusaurus.png",
-            "static/img/favicon.ico",
-            "static/img/logo.svg",
-            "static/img/undraw_docusaurus_mountain.svg",
-            "static/img/undraw_docusaurus_react.svg",
-            "static/img/undraw_docusaurus_tree.svg"
-          ],
-          "apagar": [],
-          "tree_antes": "65a98e97f89eedf7996b82b014669941b609e65f",
-          "tree_depois": "98ee666850cc8547cf72bc1ad7acd966e431d217"
-        },
-        {
-          "numero": 2,
-          "mensagem": "chore: configurar o site em português e para o GitHub Pages",
+          "mensagem": "feat: criar o site com o Docusaurus e configurá-lo em português",
           "ficheiros": [
             ".gitattributes",
-            "docusaurus.config.js",
-            "package-lock.json",
-            "package.json",
-            "sidebars.js",
-            "src/pages/index.js"
-          ],
-          "apagar": [],
-          "tree_antes": "98ee666850cc8547cf72bc1ad7acd966e431d217",
-          "tree_depois": "72f6ff392c51a7b1019ae4371f1f7990fd3d2dbf"
-        },
-        {
-          "numero": 3,
-          "mensagem": "chore: retirar os exemplos do Docusaurus e pôr a marca do site",
-          "ficheiros": [
+            ".gitignore",
+            "README.md",
             "blog/2026-12-20-bem-vindos.md",
             "blog/authors.yml",
             "blog/tags.yml",
             "docs/intro.md",
             "docusaurus.config.js",
+            "package-lock.json",
+            "package.json",
+            "sidebars.js",
             "src/css/custom.css",
             "src/pages/index.js",
+            "src/pages/index.module.css",
+            "static/.nojekyll",
             "static/img/favicon.svg",
             "static/img/logo.svg"
           ],
-          "apagar": [
-            "blog/2019-05-28-first-blog-post.mdx",
-            "blog/2019-05-29-long-blog-post.mdx",
-            "blog/2021-08-01-mdx-blog-post.mdx",
-            "blog/2021-08-26-welcome/docusaurus-plushie-banner.jpeg",
-            "blog/2021-08-26-welcome/index.mdx",
-            "docs/intro.mdx",
-            "docs/tutorial-basics/_category_.json",
-            "docs/tutorial-basics/congratulations.mdx",
-            "docs/tutorial-basics/create-a-blog-post.mdx",
-            "docs/tutorial-basics/create-a-document.mdx",
-            "docs/tutorial-basics/create-a-page.mdx",
-            "docs/tutorial-basics/deploy-your-site.mdx",
-            "docs/tutorial-basics/markdown-features.mdx",
-            "docs/tutorial-extras/_category_.json",
-            "docs/tutorial-extras/img/docsVersionDropdown.png",
-            "docs/tutorial-extras/img/localeDropdown.png",
-            "docs/tutorial-extras/manage-docs-versions.mdx",
-            "docs/tutorial-extras/translate-your-site.mdx",
-            "src/components/HomepageFeatures/index.js",
-            "src/components/HomepageFeatures/styles.module.css",
-            "src/pages/markdown-page.mdx",
-            "static/img/docusaurus-social-card.jpg",
-            "static/img/docusaurus.png",
-            "static/img/favicon.ico",
-            "static/img/undraw_docusaurus_mountain.svg",
-            "static/img/undraw_docusaurus_react.svg",
-            "static/img/undraw_docusaurus_tree.svg"
-          ],
-          "tree_antes": "72f6ff392c51a7b1019ae4371f1f7990fd3d2dbf",
+          "apagar": [],
+          "tree_antes": "65a98e97f89eedf7996b82b014669941b609e65f",
           "tree_depois": "4334de3fe14deab79ffd9b9d1b64aebf460c68b3"
         }
       ],
@@ -145,36 +61,18 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "ci: publicar o site no GitHub Pages",
-          "ficheiros": [
-            ".github/workflows/publicar.yml"
-          ],
-          "apagar": [],
-          "tree_antes": "4334de3fe14deab79ffd9b9d1b64aebf460c68b3",
-          "tree_depois": "0fda2b4ad4f8ff81cb2526029df549710516a6ff"
-        },
-        {
-          "numero": 2,
-          "mensagem": "ci: construir o site em cada pull request",
-          "ficheiros": [
-            ".github/workflows/verificar.yml"
-          ],
-          "apagar": [],
-          "tree_antes": "0fda2b4ad4f8ff81cb2526029df549710516a6ff",
-          "tree_depois": "5aac351a069186a5acb2b9b3034aa55cfef926df"
-        },
-        {
-          "numero": 3,
-          "mensagem": "docs: escrever o README, as regras de contribuição e os modelos",
+          "mensagem": "ci: publicar o site no GitHub Pages e documentar o repositório",
           "ficheiros": [
             ".github/ISSUE_TEMPLATE/bug.md",
             ".github/ISSUE_TEMPLATE/tarefa.md",
             ".github/pull_request_template.md",
+            ".github/workflows/publicar.yml",
+            ".github/workflows/verificar.yml",
             "CONTRIBUTING.md",
             "README.md"
           ],
           "apagar": [],
-          "tree_antes": "5aac351a069186a5acb2b9b3034aa55cfef926df",
+          "tree_antes": "4334de3fe14deab79ffd9b9d1b64aebf460c68b3",
           "tree_depois": "86cb903e3a8f0fcb38816691c075557de0c9fee1"
         }
       ],
@@ -211,33 +109,15 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "chore(release): passar a versão para 0.1.0",
+          "mensagem": "chore(release): preparar a versão 0.1.0",
           "ficheiros": [
+            "CHANGELOG.md",
+            "README.md",
             "package-lock.json",
             "package.json"
           ],
           "apagar": [],
           "tree_antes": "86cb903e3a8f0fcb38816691c075557de0c9fee1",
-          "tree_depois": "e68593b9a6b1eded812f15e18850d317f39302f4"
-        },
-        {
-          "numero": 2,
-          "mensagem": "docs(release): registar as alterações da versão 0.1.0",
-          "ficheiros": [
-            "CHANGELOG.md"
-          ],
-          "apagar": [],
-          "tree_antes": "e68593b9a6b1eded812f15e18850d317f39302f4",
-          "tree_depois": "dc8514eee66e33fa38a2ae4c577dd915511341f1"
-        },
-        {
-          "numero": 3,
-          "mensagem": "docs(release): atualizar o README para a versão 0.1.0",
-          "ficheiros": [
-            "README.md"
-          ],
-          "apagar": [],
-          "tree_antes": "dc8514eee66e33fa38a2ae4c577dd915511341f1",
           "tree_depois": "bc79e1f880022832be641d332d87473cb63c16aa"
         }
       ],

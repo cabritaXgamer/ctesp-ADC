@@ -9,44 +9,26 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "docs: escrever a introdução, o que é uma campanha e o ciclo de vida",
+          "mensagem": "docs: escrever o guia da gestão de campanhas",
           "ficheiros": [
             "docs/a-nossa-aplicacao.md",
             "docs/ciclo-de-vida.md",
+            "docs/executar-e-medir/_category_.json",
+            "docs/executar-e-medir/criativos-e-aprovacao.md",
+            "docs/executar-e-medir/metricas.md",
+            "docs/glossario.md",
             "docs/intro.md",
             "docs/o-que-e-uma-campanha.md",
+            "docs/planear/_category_.json",
+            "docs/planear/budget.md",
+            "docs/planear/canais.md",
+            "docs/planear/objetivos-e-publico.md",
             "docusaurus.config.js",
             "package-lock.json",
             "package.json"
           ],
           "apagar": [],
           "tree_antes": "bc79e1f880022832be641d332d87473cb63c16aa",
-          "tree_depois": "c6545d25df04494795df90b31d81c91b5e5c2362"
-        },
-        {
-          "numero": 2,
-          "mensagem": "docs: escrever a parte Planear do guia: objetivos, público, canais e budget",
-          "ficheiros": [
-            "docs/planear/_category_.json",
-            "docs/planear/budget.md",
-            "docs/planear/canais.md",
-            "docs/planear/objetivos-e-publico.md"
-          ],
-          "apagar": [],
-          "tree_antes": "c6545d25df04494795df90b31d81c91b5e5c2362",
-          "tree_depois": "292026874a6cbced1f75a3758fe7b32719377412"
-        },
-        {
-          "numero": 3,
-          "mensagem": "docs: escrever criativos, métricas e o glossário",
-          "ficheiros": [
-            "docs/executar-e-medir/_category_.json",
-            "docs/executar-e-medir/criativos-e-aprovacao.md",
-            "docs/executar-e-medir/metricas.md",
-            "docs/glossario.md"
-          ],
-          "apagar": [],
-          "tree_antes": "292026874a6cbced1f75a3758fe7b32719377412",
           "tree_depois": "649f25cc7490e304a58163a35c9285436b40288d"
         }
       ],
@@ -95,40 +77,20 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "feat: mostrar na página inicial as etapas de uma campanha e a aplicação",
+          "mensagem": "feat: completar a página inicial e criar a calculadora de métricas",
           "ficheiros": [
+            "docs/executar-e-medir/metricas.md",
+            "docusaurus.config.js",
+            "src/components/Calculadora/index.js",
+            "src/components/Calculadora/styles.module.css",
             "src/components/Etapas/index.js",
             "src/components/Etapas/styles.module.css",
+            "src/pages/calculadora.mdx",
             "src/pages/index.js",
             "src/pages/index.module.css"
           ],
           "apagar": [],
           "tree_antes": "649f25cc7490e304a58163a35c9285436b40288d",
-          "tree_depois": "6b2362b5910b15e1c9bbe5866ba3409101150499"
-        },
-        {
-          "numero": 2,
-          "mensagem": "feat: acrescentar a calculadora de métricas",
-          "ficheiros": [
-            "src/components/Calculadora/index.js",
-            "src/components/Calculadora/styles.module.css",
-            "src/pages/calculadora.mdx"
-          ],
-          "apagar": [],
-          "tree_antes": "6b2362b5910b15e1c9bbe5866ba3409101150499",
-          "tree_depois": "c52232fc6f62ce60fbbdea0590a772385dbece4b"
-        },
-        {
-          "numero": 3,
-          "mensagem": "feat: ligar a calculadora no menu, no rodapé, na página inicial e nas métricas",
-          "ficheiros": [
-            "docs/executar-e-medir/metricas.md",
-            "docusaurus.config.js",
-            "src/pages/index.js",
-            "src/pages/index.module.css"
-          ],
-          "apagar": [],
-          "tree_antes": "c52232fc6f62ce60fbbdea0590a772385dbece4b",
           "tree_depois": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd"
         }
       ],
@@ -182,34 +144,16 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "docs: acrescentar as etiquetas do blog e o artigo dos cinco erros",
+          "mensagem": "docs: escrever dois artigos no blog e a página Sobre nós",
           "ficheiros": [
+            "blog/2026-12-20-campanha-de-natal.md",
             "blog/2026-12-20-cinco-erros.md",
-            "blog/tags.yml"
-          ],
-          "apagar": [],
-          "tree_antes": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd",
-          "tree_depois": "a24867648d26cbc0f66dbee2d4b6534f6c6d6d74"
-        },
-        {
-          "numero": 2,
-          "mensagem": "docs: escrever o estudo de caso da campanha de Natal",
-          "ficheiros": [
-            "blog/2026-12-20-campanha-de-natal.md"
-          ],
-          "apagar": [],
-          "tree_antes": "a24867648d26cbc0f66dbee2d4b6534f6c6d6d74",
-          "tree_depois": "d32b64c352e29ba05e18c227e871583aaf41aca4"
-        },
-        {
-          "numero": 3,
-          "mensagem": "feat: acrescentar a página Sobre nós",
-          "ficheiros": [
+            "blog/tags.yml",
             "docusaurus.config.js",
             "src/pages/sobre.md"
           ],
           "apagar": [],
-          "tree_antes": "d32b64c352e29ba05e18c227e871583aaf41aca4",
+          "tree_antes": "7c73b9b12a6447ab79e3ab92ad025499f2c9c1dd",
           "tree_depois": "c1eba617edcd63e5d9e1957e8ce0cdb845031718"
         }
       ],
@@ -266,33 +210,15 @@
       "commits": [
         {
           "numero": 1,
-          "mensagem": "chore(release): passar a versão para 1.0.0",
+          "mensagem": "chore(release): preparar a versão 1.0.0",
           "ficheiros": [
+            "CHANGELOG.md",
+            "README.md",
             "package-lock.json",
             "package.json"
           ],
           "apagar": [],
           "tree_antes": "c1eba617edcd63e5d9e1957e8ce0cdb845031718",
-          "tree_depois": "4c3cec64135e64ddf27a3d42db1950caba4df37a"
-        },
-        {
-          "numero": 2,
-          "mensagem": "docs(release): registar as alterações da versão 1.0.0",
-          "ficheiros": [
-            "CHANGELOG.md"
-          ],
-          "apagar": [],
-          "tree_antes": "4c3cec64135e64ddf27a3d42db1950caba4df37a",
-          "tree_depois": "848333a3868b7614d813cc0fcc54329e149f8ad1"
-        },
-        {
-          "numero": 3,
-          "mensagem": "docs(release): atualizar o README para a versão 1.0.0",
-          "ficheiros": [
-            "README.md"
-          ],
-          "apagar": [],
-          "tree_antes": "848333a3868b7614d813cc0fcc54329e149f8ad1",
           "tree_depois": "a5363f1a0b80b3e406b2782d959a398885477eef"
         }
       ],

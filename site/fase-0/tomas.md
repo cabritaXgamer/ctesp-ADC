@@ -231,9 +231,9 @@ git switch -c feature/0.2-publicacao
   **Deves ver** `Deleted branch feature/0.2-publicacao (was ...)` e depois `Switched to a new branch 'feature/0.2-publicacao'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch feature/0.2-publicacao` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 11 — Copia e grava os 3 commits
+### Passo 11 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -241,74 +241,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 0.2 1
 ```
 
-**Deves ver** `Copiados 1 ficheiro`: `.github/workflows/publicar.yml`.
+**Deves ver** `Copiados 7 ficheiros`: `.github/ISSUE_TEMPLATE/bug.md`, `.github/ISSUE_TEMPLATE/tarefa.md`, `.github/pull_request_template.md`, `.github/workflows/publicar.yml`, `.github/workflows/verificar.yml`, `CONTRIBUTING.md`, `README.md`.
 
 ```bash
 git add -A
-git commit -m "ci: publicar o site no GitHub Pages"
+git commit -m "ci: publicar o site no GitHub Pages e documentar o repositório"
 ```
 
-**Deves ver** uma linha a terminar em `1 file changed, 55 insertions(+)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.2 2
-```
-
-**Deves ver** `Copiados 1 ficheiro`: `.github/workflows/verificar.yml`.
-
-```bash
-git add -A
-git commit -m "ci: construir o site em cada pull request"
-```
-
-**Deves ver** uma linha a terminar em `1 file changed, 27 insertions(+)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.2 3
-```
-
-**Deves ver** `Copiados 5 ficheiros`: `.github/ISSUE_TEMPLATE/bug.md`, `.github/ISSUE_TEMPLATE/tarefa.md`, `.github/pull_request_template.md`, `CONTRIBUTING.md`, `README.md`.
-
-```bash
-git add -A
-git commit -m "docs: escrever o README, as regras de contribuição e os modelos"
-```
-
-**Deves ver** uma linha a terminar em `5 files changed, 182 insertions(+), 25 deletions(-)`.
+**Deves ver** uma linha a terminar em `7 files changed, 264 insertions(+), 25 deletions(-)`.
 
 
 ### Passo 12 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 0.2
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 0.2` | `Tudo certo: o ramo 'feature/0.2-publicacao' está igual ao original no fim da unidade 0.2.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx docs: escrever o README, as regras de contribuição e os modelos
-xxxxxxx ci: construir o site em cada pull request
-xxxxxxx ci: publicar o site no GitHub Pages
+xxxxxxx ci: publicar o site no GitHub Pages e documentar o repositório
 ```
 
 ### Passo 13 — Experimenta o que gravaste

@@ -107,9 +107,9 @@ git switch -c feature/0.1-criar-o-site
   **Deves ver** `Deleted branch feature/0.1-criar-o-site (was ...)` e depois `Switched to a new branch 'feature/0.1-criar-o-site'`.
 - **Se aparecerem linhas**, são commits que já gravaste. Não apagues nada: muda para o ramo com `git switch feature/0.1-criar-o-site` e continua no passo seguinte. Se o `copiar.py` responder com `ERRO`, avisa o grupo antes de mexer em mais alguma coisa.
 
-### Passo 4 — Copia e grava os 3 commits
+### Passo 4 — Copia e grava o commit
 
-São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
+É um só commit. Faz-se em dois tempos: primeiro copias os ficheiros, depois gravas.
 
 | Comando | O que faz |
 |---|---|
@@ -117,74 +117,40 @@ São 3 commits. Cada um faz-se em dois tempos: primeiro copias os ficheiros, dep
 | `git add -A` | Diz ao Git que as alterações que estão na pasta são para entrar no próximo commit |
 | `git commit -m "mensagem"` | Grava essas alterações num commit **teu**, com o teu nome e a mensagem entre aspas |
 
-Faz um commit de cada vez, pela ordem em que estão aqui. Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
+Se o primeiro comando responder com `ERRO`, para e lê a mensagem: ela diz o que está mal e o que fazer. Não corras os comandos seguintes.
 
 Se aparecerem linhas começadas por `warning:` a falar de `LF` e `CRLF`, podes ignorá-las. São avisos sobre o tipo de fim de linha dos ficheiros e não afetam nada.
-
-**Commit 1 de 3**
 
 ```bash
 python ../ctesp-ADC/site/copiar.py 0.1 1
 ```
 
-**Deves ver** `Copiados 40 ficheiros`: `.gitignore`, `README.md`, `blog/2019-05-28-first-blog-post.mdx`, `blog/2019-05-29-long-blog-post.mdx`, `blog/2021-08-01-mdx-blog-post.mdx`, `blog/2021-08-26-welcome/docusaurus-plushie-banner.jpeg`, `blog/2021-08-26-welcome/index.mdx`, `blog/authors.yml`, `blog/tags.yml`, `docs/intro.mdx`, `docs/tutorial-basics/_category_.json`, `docs/tutorial-basics/congratulations.mdx`, `docs/tutorial-basics/create-a-blog-post.mdx`, `docs/tutorial-basics/create-a-document.mdx`, `docs/tutorial-basics/create-a-page.mdx`, `docs/tutorial-basics/deploy-your-site.mdx`, `docs/tutorial-basics/markdown-features.mdx`, `docs/tutorial-extras/_category_.json`, `docs/tutorial-extras/img/docsVersionDropdown.png`, `docs/tutorial-extras/img/localeDropdown.png`, `docs/tutorial-extras/manage-docs-versions.mdx`, `docs/tutorial-extras/translate-your-site.mdx`, `docusaurus.config.js`, `package-lock.json`, `package.json`, `sidebars.js`, `src/components/HomepageFeatures/index.js`, `src/components/HomepageFeatures/styles.module.css`, `src/css/custom.css`, `src/pages/index.js`, `src/pages/index.module.css`, `src/pages/markdown-page.mdx`, `static/.nojekyll`, `static/img/docusaurus-social-card.jpg`, `static/img/docusaurus.png`, `static/img/favicon.ico`, `static/img/logo.svg`, `static/img/undraw_docusaurus_mountain.svg`, `static/img/undraw_docusaurus_react.svg`, `static/img/undraw_docusaurus_tree.svg`.
+**Deves ver** `Copiados 17 ficheiros`: `.gitattributes`, `.gitignore`, `README.md`, `blog/2026-12-20-bem-vindos.md`, `blog/authors.yml`, `blog/tags.yml`, `docs/intro.md`, `docusaurus.config.js`, `package-lock.json`, `package.json`, `sidebars.js`, `src/css/custom.css`, `src/pages/index.js`, `src/pages/index.module.css`, `static/.nojekyll`, `static/img/favicon.svg`, `static/img/logo.svg`.
 
 ```bash
 git add -A
-git commit -m "chore: criar o site com o Docusaurus"
+git commit -m "feat: criar o site com o Docusaurus e configurá-lo em português"
 ```
 
-**Deves ver** uma linha a terminar em `40 files changed, 21176 insertions(+), 2 deletions(-)`.
-
-**Commit 2 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.1 2
-```
-
-**Deves ver** `Copiados 6 ficheiros`: `.gitattributes`, `docusaurus.config.js`, `package-lock.json`, `package.json`, `sidebars.js`, `src/pages/index.js`.
-
-```bash
-git add -A
-git commit -m "chore: configurar o site em português e para o GitHub Pages"
-```
-
-**Deves ver** uma linha a terminar em `6 files changed, 79 insertions(+), 95 deletions(-)`.
-
-**Commit 3 de 3**
-
-```bash
-python ../ctesp-ADC/site/copiar.py 0.1 3
-```
-
-**Deves ver** `Copiados 9 ficheiros`: `blog/2026-12-20-bem-vindos.md`, `blog/authors.yml`, `blog/tags.yml`, `docs/intro.md`, `docusaurus.config.js`, `src/css/custom.css`, `src/pages/index.js`, `static/img/favicon.svg`, `static/img/logo.svg`.
-
-```bash
-git add -A
-git commit -m "chore: retirar os exemplos do Docusaurus e pôr a marca do site"
-```
-
-**Deves ver** uma linha a terminar em `36 files changed, 91 insertions(+), 1210 deletions(-)`.
+**Deves ver** uma linha a terminar em `17 files changed, 20041 insertions(+), 2 deletions(-)`.
 
 
 ### Passo 5 — Confirma que ficou igual ao original
 
 ```bash
 python ../ctesp-ADC/site/verificar.py 0.1
-git log --oneline -3
+git log --oneline -1
 ```
 
 | Comando | O que deves ver |
 |---|---|
 | `python ../ctesp-ADC/site/verificar.py 0.1` | `Tudo certo: o ramo 'feature/0.1-criar-o-site' está igual ao original no fim da unidade 0.1.` Este comando compara o que gravaste com o que está no repositório de trabalho. Não altera nada |
-| `git log --oneline -3` | Os teus 3 commits, do mais recente para o mais antigo |
+| `git log --oneline -1` | O teu commit |
 
-A lista do `git log` deve ser esta. No lugar de `xxxxxxx` aparece um código diferente em cada commit, que é a identificação que o Git lhe deu:
+O `git log` deve mostrar esta linha. No lugar de `xxxxxxx` aparece um código, que é a identificação que o Git deu ao commit:
 
 ```text
-xxxxxxx chore: retirar os exemplos do Docusaurus e pôr a marca do site
-xxxxxxx chore: configurar o site em português e para o GitHub Pages
-xxxxxxx chore: criar o site com o Docusaurus
+xxxxxxx feat: criar o site com o Docusaurus e configurá-lo em português
 ```
 
 ### Passo 6 — Experimenta o que gravaste
@@ -350,7 +316,7 @@ Se encontraste um problema, escolhe **Request changes** em vez de **Approve**, d
 
 Este é o único pull request da fase que não vai para o `develop`. Se for junto ao ramo errado, o `main` fica sem a versão e a tag fica no sítio errado.
 
-Por baixo do título do pull request tem de estar escrito `... wants to merge 3 commits into main from release/v0.1.0`.
+Por baixo do título do pull request tem de estar escrito `... wants to merge 1 commit into main from release/v0.1.0`.
 
 Se disser `into develop`, **não juntes**. Avisa Ricardo, que corrige o destino no botão **Edit**, à direita do título. Depois de corrigido, atualiza a página e confirma outra vez.
 
@@ -448,10 +414,10 @@ Os commits ficam em teu nome, por isso convém saberes explicar o que está nele
 
 ### Unidade 0.1 — Criar o site com o Docusaurus
 
-- **Commit 1, o site criado pelo Docusaurus.** O comando `npx create-docusaurus@latest site classic` gera um site completo, com páginas de exemplo em inglês. Fica num commit à parte para se ver no histórico o que veio do Docusaurus e o que foi feito pelo grupo.
+- **O ponto de partida.** O comando `npx create-docusaurus@latest site classic` gera um site completo, com páginas de exemplo em inglês. Este commit parte desse site gerado, configura-o e troca os exemplos pela marca do site.
 - **`package.json`** lista as dependências (o Docusaurus e o React) e os comandos: `npm start`, `npm run build`, `npm run serve`. **`package-lock.json`** fixa a versão exata de cada dependência. É por causa dele que o `npm ci` instala as mesmas versões em todos os computadores e no GitHub Actions.
 - **`.gitignore`** deixa de fora a pasta `node_modules` (as dependências instaladas, centenas de megabytes) e a pasta `build` (o site construído). As duas geram-se a partir do código.
-- **Commit 2, `docusaurus.config.js`**, é a configuração do site. `url` e `baseUrl` dizem onde o site fica publicado: `https://blive77.github.io/ADC-Site/`. `organizationName` e `projectName` são o dono e o nome do repositório. `i18n` põe o site em português de Portugal, o que traduz os textos do próprio Docusaurus (por exemplo "Editar esta página"). `routeBasePath: 'guia'` faz as páginas do guia ficarem em `/guia/...`. `onBrokenLinks: 'throw'` faz a construção falhar se houver uma ligação partida. `editUrl` acrescenta a cada página uma ligação para a editar no GitHub.
+- **`docusaurus.config.js`** é a configuração do site. `url` e `baseUrl` dizem onde o site fica publicado: `https://blive77.github.io/ADC-Site/`. `organizationName` e `projectName` são o dono e o nome do repositório. `i18n` põe o site em português de Portugal, o que traduz os textos do próprio Docusaurus (por exemplo "Editar esta página"). `routeBasePath: 'guia'` faz as páginas do guia ficarem em `/guia/...`. `onBrokenLinks: 'throw'` faz a construção falhar se houver uma ligação partida. `editUrl` acrescenta a cada página uma ligação para a editar no GitHub.
 - **`sidebars.js`** define o menu lateral do guia. É gerado a partir dos ficheiros da pasta `docs`.
 - **`.gitattributes`** obriga a que os ficheiros fiquem com fins de linha LF em qualquer sistema, como no TP2.
-- **Commit 3** apaga os exemplos do Docusaurus e põe a marca do site. **`static/img/logo.svg`** é o logótipo, um megafone desenhado em SVG (texto que descreve formas), que serve também de ícone do separador. **`src/css/custom.css`** muda a cor principal para laranja, com um tom mais claro no modo escuro. **`src/pages/index.js`** é a página inicial, um componente React. **`docs/intro.md`** é a primeira página do guia, com uma caixa de aviso (`:::info`). **`blog/authors.yml`** define os três autores e **`blog/tags.yml`** as etiquetas que os artigos podem usar.
+- **Os exemplos do Docusaurus** foram apagados e substituídos pela marca do site. **`static/img/logo.svg`** é o logótipo, um megafone desenhado em SVG (texto que descreve formas), que serve também de ícone do separador. **`src/css/custom.css`** muda a cor principal para laranja, com um tom mais claro no modo escuro. **`src/pages/index.js`** é a página inicial, um componente React. **`docs/intro.md`** é a primeira página do guia, com uma caixa de aviso (`:::info`). **`blog/authors.yml`** define os três autores e **`blog/tags.yml`** as etiquetas que os artigos podem usar.

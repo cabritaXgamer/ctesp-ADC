@@ -18,8 +18,20 @@
 
 .buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
   align-items: center;
   justify-content: center;
+}
+
+.botaoClaro {
+  --ifm-button-border-color: #fff;
+  color: #fff;
+}
+
+.botaoClaro:hover {
+  color: var(--ifm-color-primary);
+  background: #fff;
 }
 
 .aplicacao {
