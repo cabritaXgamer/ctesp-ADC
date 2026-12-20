@@ -63,6 +63,8 @@ git switch feature/1.1-guia
 
 Agora experimenta:
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 Instala as dependências (esta unidade acrescenta uma) e arranca o site:
 
 ```bash
@@ -267,6 +269,8 @@ xxxxxxx feat: completar a página inicial e criar a calculadora de métricas
 ```
 
 ### Passo 13 — Experimenta o que gravaste
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci
@@ -486,6 +490,8 @@ xxxxxxx docs: escrever dois artigos no blog e a página Sobre nós
 ```
 
 ### Passo 23 — Experimenta o que gravaste
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci
@@ -708,6 +714,8 @@ xxxxxxx chore(release): preparar a versão 1.0.0
 ```
 
 ### Passo 33 — Experimenta o que gravaste
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci

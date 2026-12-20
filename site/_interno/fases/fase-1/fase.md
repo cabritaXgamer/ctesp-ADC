@@ -16,6 +16,8 @@ São quatro unidades: três de conteúdo e a release. O método é o mesmo da Fa
 
 **Antes de cada experiência:** a unidade 1.1 acrescenta uma dependência (os diagramas Mermaid). Por isso, nos passos de experimentar, corre sempre `npm ci` antes de `npm start`.
 
+**Se o `npm` der erro no PowerShell** (`npm.ps1 cannot be loaded because running scripts is disabled on this system`), escreve `npm.cmd` em vez de `npm`, em todos os comandos: `npm.cmd ci`, `npm.cmd run build`, `npm.cmd start`. É o mesmo programa, e não é preciso mudar nada no Windows. No Git Bash, o `npm` funciona sem isto.
+
 @@ verificacao
 - A release `v1.0.0` publicada, com a tag no `main`
 - O fluxo *Publicar o site* do merge da release com um visto verde

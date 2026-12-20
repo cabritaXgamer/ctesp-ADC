@@ -62,6 +62,8 @@ git switch feature/0.1-criar-o-site
 
 Agora experimenta:
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 Instala as dependências do site. Da primeira vez demora alguns minutos:
 
 ```bash
@@ -184,6 +186,8 @@ git switch feature/0.2-publicacao
 **Deves ver** `Switched to a new branch 'feature/0.2-publicacao'`.
 
 Agora experimenta:
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 Constrói o site:
 
@@ -385,6 +389,8 @@ xxxxxxx chore(release): preparar a versão 0.1.0
 ```
 
 ### Passo 20 — Experimenta o que gravaste
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci

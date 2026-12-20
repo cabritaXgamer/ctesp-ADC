@@ -33,6 +33,8 @@ node --version
 
 Se o `node` não for reconhecido, instala a versão **LTS** de https://nodejs.org/ (deixa as opções da instalação como estão), fecha o terminal, abre outro e repete. O Node.js traz o `npm`, que instala o Docusaurus.
 
+**Se o `npm` der erro no PowerShell** (`npm.ps1 cannot be loaded because running scripts is disabled on this system`), escreve `npm.cmd` em vez de `npm`, em todos os comandos: `npm.cmd ci`, `npm.cmd run build`, `npm.cmd start`. É o mesmo programa, e não é preciso mudar nada no Windows. No Git Bash, o `npm` funciona sem isto.
+
 ### Passo A2 — Aceita o convite do repositório do site
 
 Abre https://github.com/Blive77/ADC-Site/invitations e clica em **Accept invitation**. Se a página disser que não há convite, pede a Fabio para te adicionar (passo B4).

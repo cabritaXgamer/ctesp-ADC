@@ -8,6 +8,8 @@ São três unidades: duas tarefas e a release.
 
 **Antes de começar:** o site precisa do Node.js 20 ou superior (Preparação, passo A1). Da primeira vez que se corre `npm ci` numa pasta, a instalação demora alguns minutos.
 
+**Se o `npm` der erro no PowerShell** (`npm.ps1 cannot be loaded because running scripts is disabled on this system`), escreve `npm.cmd` em vez de `npm`, em todos os comandos: `npm.cmd ci`, `npm.cmd run build`, `npm.cmd start`. É o mesmo programa, e não é preciso mudar nada no Windows. No Git Bash, o `npm` funciona sem isto.
+
 ## Páginas de cada um
 
 Cada pessoa segue a sua página, do primeiro ao último passo.

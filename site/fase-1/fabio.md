@@ -157,6 +157,8 @@ xxxxxxx docs: escrever o guia da gestão de campanhas
 
 ### Passo 6 — Experimenta o que gravaste
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 Instala as dependências (esta unidade acrescenta uma) e arranca o site:
 
 ```bash
@@ -283,6 +285,8 @@ git switch feature/1.2-pagina-inicial-e-calculadora
 
 Agora experimenta:
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 ```bash
 npm ci
 npm start
@@ -391,6 +395,8 @@ git switch feature/1.3-blog-e-sobre-nos
 
 Agora experimenta:
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 ```bash
 npm ci
 npm start
@@ -498,6 +504,8 @@ git switch release/v1.0.0
 **Deves ver** `Switched to a new branch 'release/v1.0.0'`.
 
 Agora experimenta:
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci

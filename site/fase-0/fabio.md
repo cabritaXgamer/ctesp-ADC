@@ -156,6 +156,8 @@ xxxxxxx feat: criar o site com o Docusaurus e configurá-lo em português
 
 ### Passo 6 — Experimenta o que gravaste
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 Instala as dependências do site. Da primeira vez demora alguns minutos:
 
 ```bash
@@ -387,6 +389,8 @@ xxxxxxx ci: publicar o site no GitHub Pages e documentar o repositório
 
 ### Passo 16 — Experimenta o que gravaste
 
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
+
 Constrói o site:
 
 ```bash
@@ -505,6 +509,8 @@ git switch release/v0.1.0
 **Deves ver** `Switched to a new branch 'release/v0.1.0'`.
 
 Agora experimenta:
+
+No PowerShell, se o `npm` der o erro `running scripts is disabled on this system`, escreve `npm.cmd` em vez de `npm` (por exemplo, `npm.cmd ci`).
 
 ```bash
 npm ci
