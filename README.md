@@ -1,5 +1,7 @@
 # Repositório de trabalho — começa aqui
 
+> **TP3 — o site.** Os guias do site estão na pasta [`site`](site/). Começa pela [Preparação do site](site/preparacao.md) e depois segue a [Fase 0 do site](site/fase-0/README.md). O resto desta página é do TP2.
+
 Este é o repositório onde o trabalho de cada fase é preparado. Tem duas coisas:
 
 - **os ficheiros de cada commit**, prontos a copiar para o repositório oficial;

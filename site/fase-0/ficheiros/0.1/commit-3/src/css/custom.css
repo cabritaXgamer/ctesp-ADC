@@ -1,0 +1,30 @@
+/**
+ * Estilos globais do site.
+ *
+ * O Docusaurus usa o Infima, que se configura com variáveis CSS. Aqui
+ * ficam as cores da marca: um laranja escuro no modo claro e um laranja
+ * mais claro no modo escuro, para o texto continuar legível.
+ */
+
+:root {
+  --ifm-color-primary: #c2410c;
+  --ifm-color-primary-dark: #af3b0b;
+  --ifm-color-primary-darker: #a5370a;
+  --ifm-color-primary-darkest: #882d08;
+  --ifm-color-primary-light: #d5470d;
+  --ifm-color-primary-lighter: #df4a0e;
+  --ifm-color-primary-lightest: #f05a1b;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #fb923c;
+  --ifm-color-primary-dark: #fa7f1b;
+  --ifm-color-primary-darker: #fa760b;
+  --ifm-color-primary-darkest: #d45f04;
+  --ifm-color-primary-light: #fca55d;
+  --ifm-color-primary-lighter: #fcae6d;
+  --ifm-color-primary-lightest: #fdcb9e;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}

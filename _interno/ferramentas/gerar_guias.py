@@ -331,7 +331,7 @@ def passo_ramo(u: dict, config: dict) -> tuple[str, str]:
 
 def passo_commits(u: dict, config: dict) -> tuple[str, str]:
     """Passo em que se copiam os ficheiros e se gravam os commits, um a um."""
-    trabalho = config["pasta_trabalho"]
+    trabalho = config["ferramentas"]
     copiar = f"python ../{trabalho}/copiar.py"
     n = len(u["commits"])
     linhas = [
@@ -361,7 +361,7 @@ def passo_commits(u: dict, config: dict) -> tuple[str, str]:
 
 def passo_igual(u: dict, config: dict) -> tuple[str, str]:
     """Passo em que se confirma que o ramo ficou igual ao original."""
-    verificar = f"python ../{config['pasta_trabalho']}/verificar.py"
+    verificar = f"python ../{config['ferramentas']}/verificar.py"
     n, ramo = len(u["commits"]), u["ramo"]
     mensagens = "\n".join(f"xxxxxxx {c['mensagem']}" for c in reversed(u["commits"]))
     return (
@@ -430,7 +430,7 @@ def passo_pull_request(u: dict, config: dict) -> tuple[str, str]:
         f"- **Labels:** {labels}\n"
         f"- **Milestone:** `{u['milestone']}`\n\n"
         "**f)** Clica no botão verde **Create pull request**.\n\n"
-        "**g)** No fundo da página aparecem as verificações automáticas (*Testes*, *Documentação*). "
+        f"**g)** No fundo da página aparecem as verificações automáticas ({config.get('verificacoes', '*Testes*, *Documentação*')}). "
         "Espera um ou dois minutos até ficarem com um visto verde."
     )
     if u["tipo"] == "stories":
@@ -550,7 +550,7 @@ def passo_merge(destino: str, apagar_ramo: bool, extra: str = "") -> tuple[str, 
 
 def passo_atualizar_e_verificar(u: dict, config: dict, apagar: str | None) -> tuple[str, str]:
     """Passo em que se atualiza o ``develop`` e se confirma que ficou igual ao original."""
-    verificar = f"python ../{config['pasta_trabalho']}/verificar.py"
+    verificar = f"python ../{config['ferramentas']}/verificar.py"
     comandos = ["git switch develop", "git pull"]
     tabela = (
         "| `git switch develop` | Volta ao ramo `develop` |\n"
@@ -684,9 +684,11 @@ def vez_release_publicar(vez: dict, ctx: dict) -> list[tuple[str, str]]:
             f"Confirma que o main já tem a versão {numero}",
             f"Faz este passo quando {u['revisor']} te avisar que a release está no `main`.\n\n"
             "A tag vai ser criada no `main`. Se o `main` ainda não tiver a versão nova, a tag fica a marcar o código "
-            "da versão anterior. Foi o que aconteceu nas duas primeiras fases.\n\n"
-            f"Abre {b}/blob/main/gestor_campanhas/__init__.py\n\n"
-            f'**Deves ver** a linha `__version__ = "{numero}"`.\n\n'
+            f"da versão anterior.{config.get('nota_tag', ' Foi o que aconteceu nas duas primeiras fases.')}\n\n"
+            f"Abre {b}/blob/main/{config.get('ficheiro_versao', 'gestor_campanhas/__init__.py')}\n\n"
+            "**Deves ver** a linha `"
+            + config.get("linha_versao", '__version__ = "{numero}"').replace("{numero}", numero)
+            + "`.\n\n"
             f"Se vires outra versão, **não publiques a release**. O pull request foi junto ao `develop` em vez do "
             f"`main`. Avisa {u['revisor']} e corrijam assim: abre {b}/compare/main...develop?expand=1, cria um pull "
             f"request com o título `Release {versao}`, {u['revisor']} aprova e junta, e só depois voltas a este passo.",
@@ -978,7 +980,7 @@ def gerar_pagina_pessoa(pessoa: str, fase: dict, vezes: list[dict], config: dict
         f"| `{trabalho}` | O repositório de trabalho, com os ficheiros preparados e estas páginas | Nada. Só se lê e se copia de lá |\n",
         f"Abre o terminal dentro da pasta `{oficial}` e deixa-o lá até ao fim. "
         "Os comandos funcionam no terminal do VS Code, no PowerShell e no Git Bash.\n",
-        "Se algum termo não for claro, vê [O que é o quê](../conceitos.md). "
+        f"Se algum termo não for claro, vê [O que é o quê]({config.get('conceitos', '../conceitos.md')}). "
         "A ordem geral da fase está na [página da fase](README.md).\n",
         "## Os teus passos\n",
         "| Passos | O que fazes | Quando |\n|---|---|---|",
@@ -1018,7 +1020,7 @@ def gerar_pagina_fase(fase: dict, vezes: list[dict], config: dict) -> str:
     ]
     for pessoa in config["membros"]:
         partes[-1] += f"\n| {pessoa} | [{pagina(pessoa)}]({pagina(pessoa)}) |"
-    partes.append("\nOs termos usados estão explicados em [O que é o quê](../conceitos.md).\n")
+    partes.append(f"\nOs termos usados estão explicados em [O que é o quê]({config.get('conceitos', '../conceitos.md')}).\n")
     partes.append("## Ordem de trabalho\n")
     partes.append(
         "As unidades assentam umas nas outras, por isso o trabalho é feito à vez, por esta ordem. "
@@ -1049,14 +1051,14 @@ def gerar_pagina_fase(fase: dict, vezes: list[dict], config: dict) -> str:
         "Os ficheiros de cada commit estão na pasta [`ficheiros`](ficheiros/), uma subpasta por unidade "
         "e, dentro dela, uma por commit:\n"
     )
-    arvore = [f"{trabalho}/fase-{fase['numero']}/ficheiros/"]
+    arvore = [f"{config['ferramentas']}/fase-{fase['numero']}/ficheiros/"]
     for u in fase["unidades"]:
         arvore.append(f"  {u['id']}/    {u['titulo']}")
         for i, c in enumerate(u["commits"], start=1):
             arvore.append(f"    commit-{i}/    {c['mensagem']}")
     partes.append(bloco("\n".join(arvore), "text") + "\n")
     partes.append(
-        f"O comando `python ../{trabalho}/copiar.py` copia uma dessas pastas para dentro do repositório oficial. "
+        f"O comando `python ../{config['ferramentas']}/copiar.py` copia uma dessas pastas para dentro do repositório oficial. "
         "Copiar a pasta à mão, com o Explorador de Ficheiros, dá o mesmo resultado.\n"
     )
 
@@ -1064,22 +1066,25 @@ def gerar_pagina_fase(fase: dict, vezes: list[dict], config: dict) -> str:
         "## Fecho da fase\n\n"
         "Quando todas as vezes estiverem feitas, uma pessoa qualquer confirma que o repositório oficial ficou "
         f"igual ao original. No terminal, dentro da pasta `{oficial}`:\n\n"
-        + bloco(f"git switch develop\ngit pull\npython ../{trabalho}/verificar.py {ultima['id']}", "bash")
+        + bloco(f"git switch develop\ngit pull\npython ../{config['ferramentas']}/verificar.py {ultima['id']}", "bash")
         + f"\n\nDeve aparecer `Tudo certo: o ramo 'develop' está igual ao original no fim da unidade {ultima['id']}.`\n\n"
-        "Depois, confirma que tudo funciona:\n\n"
-        + bloco("python -m pytest", "bash")
-        + f"\n\nDeve terminar com `{fase['testes']} passed`.\n\n"
-        + bloco("python -m sphinx -W -b html docs docs/_build/html", "bash")
-        + "\n\nDeve terminar com `build succeeded.`\n\n"
-        + bloco("python -m gestor_campanhas", "bash")
-        + "\n\nDeve aparecer o menu inicial.\n"
+        + (fase.get("fecho") or (
+            "Depois, confirma que tudo funciona:\n\n"
+            + bloco("python -m pytest", "bash")
+            + f"\n\nDeve terminar com `{fase.get('testes')} passed`.\n\n"
+            + bloco("python -m sphinx -W -b html docs docs/_build/html", "bash")
+            + "\n\nDeve terminar com `build succeeded.`\n\n"
+            + bloco("python -m gestor_campanhas", "bash")
+            + "\n\nDeve aparecer o menu inicial."
+        ))
+        + "\n"
     )
     partes.append("### Lista de verificação\n")
     lista = [linha.strip()[2:] for linha in fase.get("verificacao", "").splitlines() if linha.strip().startswith("- ")]
     lista += [
         f"Todos os pull requests da fase juntos, cada um aprovado por outra pessoa do grupo (ver {b}/pulls?q=is%3Apr+is%3Amerged)",
         f"`verificar.py {ultima['id']}` responde `Tudo certo`",
-        "Testes a passar e documentação gerada sem avisos",
+        config.get("verificacao_final", "Testes a passar e documentação gerada sem avisos"),
     ]
     partes.append("\n".join(f"- [ ] {item}" for item in lista) + "\n")
     if fase.get("ultima") == "sim":
@@ -1121,9 +1126,16 @@ def gerar_pagina_fase(fase: dict, vezes: list[dict], config: dict) -> str:
 
 def main() -> int:
     """Gera todas as páginas e as pastas de ficheiros."""
+    global INTERNO, GUIAS, REPO
+    if len(sys.argv) > 1:
+        INTERNO = (GUIAS / sys.argv[1]).resolve()
+        GUIAS = INTERNO.parent
     config = json.loads((INTERNO / "config.json").read_text(encoding="utf-8"))
+    if "repo_codigo" in config:
+        REPO = (INTERNO / config["repo_codigo"]).resolve()
     config["pasta_oficial"] = config["repo_b"].rstrip("/").rsplit("/", 1)[-1]
     config["pasta_trabalho"] = config["repo_a"].rstrip("/").rsplit("/", 1)[-1]
+    config["ferramentas"] = "/".join(filter(None, [config["pasta_trabalho"], config.get("subpasta")]))
 
     escritos = []
     for modelo in sorted((INTERNO / "modelos").glob("*.md")):

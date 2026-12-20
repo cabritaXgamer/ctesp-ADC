@@ -1,0 +1,27 @@
+# Constrói o site em cada pull request, para confirmar que não há erros
+# (por exemplo, uma ligação partida) antes de o trabalho ser junto.
+name: Verificar o site
+
+on:
+  pull_request:
+    branches: [develop, main]
+
+jobs:
+  construir:
+    name: Construir o site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter o código
+        uses: actions/checkout@v4
+
+      - name: Instalar o Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar as dependências
+        run: npm ci
+
+      - name: Construir o site
+        run: npm run build

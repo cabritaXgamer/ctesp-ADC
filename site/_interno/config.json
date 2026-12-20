@@ -1,0 +1,19 @@
+{
+  "repo_a": "https://github.com/cabritaXgamer/ctesp-ADC",
+  "repo_b": "https://github.com/Blive77/ADC-Site",
+  "repo_codigo": "../../../_site",
+  "subpasta": "site",
+  "conceitos": "../../conceitos.md",
+  "verificacoes": "*Verificar o site / Construir o site*",
+  "ficheiro_versao": "package.json",
+  "linha_versao": "\"version\": \"{numero}\",",
+  "nota_tag": "",
+  "verificacao_final": "`npm run build` termina com `[SUCCESS]`",
+  "dono": "Fabio",
+  "membros": ["Fabio", "Tomas", "Ricardo"],
+  "utilizadores": {
+    "Fabio": "blive77",
+    "Tomas": "GLKIIRA",
+    "Ricardo": "CabritaXgamer"
+  }
+}

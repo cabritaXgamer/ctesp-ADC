@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Megafone">
+  <circle cx="32" cy="32" r="30" fill="#c2410c"/>
+  <path d="M16 27h8l18-10v30L24 37h-8a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z" fill="#fff"/>
+  <path d="M22 37l3 10a2 2 0 0 0 2 1.5h3l-3-11.5z" fill="#fde7d9"/>
+  <path d="M46 25a9 9 0 0 1 0 14" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+# Etiquetas do blog. Um artigo só pode usar etiquetas definidas aqui.
+novidades:
+  label: Novidades
+  permalink: /novidades
+  description: Notícias sobre o site
