@@ -2,6 +2,7 @@
 numero: 1
 titulo: Conteúdo e entrega
 ultima: sim
+compacto: sim
 ---
 
 @@ entrega

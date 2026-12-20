@@ -30,14 +30,14 @@ As unidades assentam umas nas outras, por isso o trabalho é feito à vez, por e
 
 | Vez | Quem | O que faz | Onde está explicado |
 |---|---|---|---|
-| 1 | Fabio | Fazer a unidade 1.1 — Guia da gestão de campanhas | [fabio.md](fabio.md), passos 1 a 10 |
-| 2 | Ricardo | Rever e juntar a unidade 1.1 (de Fabio) | [ricardo.md](ricardo.md), passos 1 a 7 |
-| 3 | Ricardo | Fazer a unidade 1.2 — Página inicial, calculadora, blog e Sobre nós | [ricardo.md](ricardo.md), passos 8 a 17 |
-| 4 | Fabio | Rever e juntar a unidade 1.2 (de Ricardo) | [fabio.md](fabio.md), passos 11 a 17 |
-| 5 | Ricardo | Preparar a release v1.0.0 | [ricardo.md](ricardo.md), passos 18 a 26 |
-| 6 | Fabio | Rever a release v1.0.0 e juntá-la ao main | [fabio.md](fabio.md), passos 18 a 25 |
-| 7 | Ricardo | Publicar a release v1.0.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 27 a 32 |
-| 8 | Fabio | Juntar a release v1.0.0 ao develop | [fabio.md](fabio.md), passos 26 a 29 |
+| 1 | Fabio | Fazer a unidade 1.1 — Guia da gestão de campanhas | [fabio.md](fabio.md), passos 1 a 6 |
+| 2 | Ricardo | Rever e juntar a unidade 1.1 (de Fabio) | [ricardo.md](ricardo.md), passos 1 a 4 |
+| 3 | Ricardo | Fazer a unidade 1.2 — Página inicial, calculadora, blog e Sobre nós | [ricardo.md](ricardo.md), passos 5 a 10 |
+| 4 | Fabio | Rever e juntar a unidade 1.2 (de Ricardo) | [fabio.md](fabio.md), passos 7 a 10 |
+| 5 | Ricardo | Preparar a release v1.0.0 | [ricardo.md](ricardo.md), passos 11 a 15 |
+| 6 | Fabio | Rever a release v1.0.0 e juntá-la ao main | [fabio.md](fabio.md), passos 11 a 14 |
+| 7 | Ricardo | Publicar a release v1.0.0 e pedir o regresso ao develop | [ricardo.md](ricardo.md), passos 16 a 18 |
+| 8 | Fabio | Juntar a release v1.0.0 ao develop | [fabio.md](fabio.md), passos 15 a 16 |
 
 ## Onde estão os ficheiros
 

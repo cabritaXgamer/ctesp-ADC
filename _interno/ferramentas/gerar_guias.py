@@ -836,6 +836,66 @@ FUNCOES = {
 }
 
 
+# Passos juntos quando a fase tem "compacto: sim": por cada papel, os grupos de
+# passos seguidos (pelos índices) e o título do passo que os junta. None mantém
+# o título do único passo do grupo.
+GRUPOS_COMPACTOS = {
+    "autor": [
+        ((0, 1), "Confirma que podes começar e cria a issue"),
+        ((2,), None),
+        ((3, 4), "Copia, grava e confirma que ficou igual ao original"),
+        ((5,), None),
+        ((6, 7, 8), "Envia o ramo, abre o pull request e avisa"),
+        ((9,), None),
+    ],
+    "revisor": [
+        ((0, 1), "Abre o pull request e lê as alterações"),
+        ((2,), None),
+        ((3, 4), "Aprova e junta o pull request ao develop"),
+        ((5, 6), "Atualiza o teu computador e avisa o grupo"),
+    ],
+    "release-preparar": [
+        ((0, 1), "Confirma que podes começar e cria a issue"),
+        ((2,), None),
+        ((3, 4), "Copia, grava e confirma que ficou igual ao original"),
+        ((5,), None),
+        ((6, 7, 8), "Envia o ramo, abre o pull request e avisa"),
+    ],
+    "release-rever": [
+        ((0, 1), "Abre o pull request e lê as alterações"),
+        ((2,), None),
+        ((3, 4, 5), "Aprova e junta o pull request ao main"),
+        ((6, 7), "Arruma o teu computador e avisa"),
+    ],
+    "release-publicar": [
+        ((0, 1), "Confirma o main e publica a release"),
+        ((2, 3), "Abre o pull request que leva a release para o develop e avisa"),
+        ((4, 5), "Quando a release estiver no develop, arruma o teu computador e fecha a milestone"),
+    ],
+    "release-juntar": [
+        ((0, 1), "Aprova e junta o pull request ao develop"),
+        ((2, 3), "Atualiza o teu computador e avisa o grupo"),
+    ],
+}
+
+
+def compactar(papel: str, lista: list[tuple[str, str]]) -> list[tuple[str, str]]:
+    """Junta passos seguidos num só, com um subtítulo por cada parte."""
+    grupos = GRUPOS_COMPACTOS.get(papel)
+    if grupos is None:
+        return lista
+    if sorted(i for indices, _ in grupos for i in indices) != list(range(len(lista))):
+        raise SystemExit(f"Os grupos compactos de '{papel}' não cobrem os {len(lista)} passos.")
+    juntos = []
+    for indices, titulo in grupos:
+        if len(indices) == 1:
+            juntos.append(lista[indices[0]])
+            continue
+        corpo = "\n\n".join(f"#### {lista[i][0]}\n\n{lista[i][1]}" for i in indices)
+        juntos.append((titulo, corpo.replace("Não avances para o passo seguinte.", "Não continues.")))
+    return juntos
+
+
 def planear_vezes(fase: dict, config: dict) -> list[dict]:
     """Calcula a ordem das vezes, os passos de cada uma e os seus números.
 
@@ -883,6 +943,8 @@ def planear_vezes(fase: dict, config: dict) -> list[dict]:
                 posicao = fase["unidades"].index(vez["unidade"])
                 ctx["unidade_anterior"] = fase["unidades"][posicao - 1] if posicao > 0 else None
             vez["lista"] = FUNCOES[vez["papel"]](vez, ctx)
+            if fase.get("compacto") == "sim":
+                vez["lista"] = compactar(vez["papel"], vez["lista"])
             vez["primeiro"] = proximo[vez["pessoa"]]
             vez["ultimo"] = vez["primeiro"] + len(vez["lista"]) - 1
             proximo[vez["pessoa"]] = vez["ultimo"] + 1
